@@ -1,0 +1,6 @@
+comparison,delta_C,ci_low,ci_high,p_value,n_folds
+QK-ZZ(TAC) vs Cox PH (TAC),-0.083,-0.155,-0.011,0.017,5
+QK-ZZ(TAC) vs RBF SurvSVM (TAC),-0.01,-0.099,0.1,0.752,5
+QK-ZZ(TAC) vs XGBoost-Cox (raw),-0.017,-0.091,0.102,0.566,5
+QK-ZZ(TAC) vs RSF (raw),-0.029,-0.104,0.053,0.481,5
+QK-ZZ(TAC) vs Cox PH (raw),-0.053,-0.129,0.034,0.241,5

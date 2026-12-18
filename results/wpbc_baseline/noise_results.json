@@ -1,0 +1,22 @@
+{
+  "ideal": {
+    "cindex_mean": 0.5285385486094414,
+    "cindex_std": 0.11096651870776106,
+    "mean_offdiag": 0.13071273692485788
+  },
+  "depolarizing": {
+    "cindex_mean": 0.5299108738541467,
+    "cindex_std": 0.10711985797973392,
+    "mean_offdiag": 0.12838023322686298
+  },
+  "depol+readout": {
+    "cindex_mean": 0.5299108738541467,
+    "cindex_std": 0.10711985797973392,
+    "mean_offdiag": 0.12838023322686298
+  },
+  "noisy+mitigated": {
+    "cindex_mean": 0.5259277756126753,
+    "cindex_std": 0.11062839527447564,
+    "mean_offdiag": 0.20764950992431488
+  }
+}

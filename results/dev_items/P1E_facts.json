@@ -1,0 +1,86 @@
+{
+ "metabric_keys": [
+  "X",
+  "T",
+  "E"
+ ],
+ "metabric_shape": [
+  1904,
+  9
+ ],
+ "metabric_events": 1103,
+ "metabric_nT": 1904,
+ "metabric_median_T": 114.9000015258789,
+ "metabric_blocks": [
+  {
+   "rows": "0-299",
+   "event_rate": 0.56,
+   "median_T": 118.8,
+   "age": 59.92
+  },
+  {
+   "rows": "300-599",
+   "event_rate": 0.617,
+   "median_T": 113.0,
+   "age": 60.77
+  },
+  {
+   "rows": "600-899",
+   "event_rate": 0.593,
+   "median_T": 112.4,
+   "age": 62.32
+  },
+  {
+   "rows": "900-1199",
+   "event_rate": 0.57,
+   "median_T": 111.1,
+   "age": 60.95
+  },
+  {
+   "rows": "1200-1499",
+   "event_rate": 0.567,
+   "median_T": 112.2,
+   "age": 60.47
+  },
+  {
+   "rows": "1500-1799",
+   "event_rate": 0.56,
+   "median_T": 123.6,
+   "age": 61.79
+  },
+  {
+   "rows": "1800-1903",
+   "event_rate": 0.606,
+   "median_T": 121.4,
+   "age": 61.93
+  }
+ ],
+ "metabric_rowidx_vs_T_spearman": 0.011818368495706442,
+ "metabric_rowidx_vs_E_spearman": -0.012050191870575086,
+ "metabric_rowidx_vs_age_spearman": 0.030305362980395042,
+ "rot_cols": [
+  "rownames",
+  "pid",
+  "year",
+  "age",
+  "meno",
+  "size",
+  "grade",
+  "nodes",
+  "pgr",
+  "er",
+  "hormon",
+  "chemo",
+  "rtime",
+  "recur",
+  "dtime",
+  "death"
+ ],
+ "rot_n": 2982,
+ "rot_recur0": 1464,
+ "rot_recur0_death1": 195,
+ "rot_recur0_death1_rtime_eq_dtime": 0.7794871794871795,
+ "rot_recur0_all_rtime_eq_dtime": 0.9706284153005464,
+ "rot_recur1_rtime_lt_dtime_frac": 1.0,
+ "rot_events_recur": 1518
+}

@@ -1,0 +1,79 @@
+{
+ "env": {
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "cpu": "Apple M4 Pro (12 cores)",
+  "threads_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null
+  }
+ },
+ "protocol": "median of 15 repeats (d<=9) / 5 repeats (d>=11); n=300 anchors; |B|=50 k-means; one patient; time.perf_counter; single process",
+ "rows": [
+  {
+   "d": 3,
+   "coalitions": 6,
+   "seconds_one_patient_one_background_point": 4.179097595624626e-05,
+   "seconds_one_patient_B50": 0.0019200830138288438,
+   "ratio_B50_over_point": 45.944919205502785,
+   "enum_seconds_one_patient_one_background_point": 9.479199070483446e-05,
+   "enum_seconds_one_patient_B50": 0.003032499982509762,
+   "max_abs_err_vs_enum_B50": 4.440892098500626e-16,
+   "max_abs_err_vs_enum_point": 1.1102230246251565e-15
+  },
+  {
+   "d": 5,
+   "coalitions": 30,
+   "seconds_one_patient_one_background_point": 0.00012420897837728262,
+   "seconds_one_patient_B50": 0.006003665999742225,
+   "ratio_B50_over_point": 48.335201514227045,
+   "enum_seconds_one_patient_one_background_point": 0.00048504100413993,
+   "enum_seconds_one_patient_B50": 0.01819987499038689,
+   "max_abs_err_vs_enum_B50": 1.3877787807814457e-16,
+   "max_abs_err_vs_enum_point": 2.498001805406602e-16
+  },
+  {
+   "d": 7,
+   "coalitions": 126,
+   "seconds_one_patient_one_background_point": 0.0002899999963119626,
+   "seconds_one_patient_B50": 0.014159499987727031,
+   "ratio_B50_over_point": 48.82586264758151,
+   "enum_seconds_one_patient_one_background_point": 0.0025084999797400087,
+   "enum_seconds_one_patient_B50": 0.0943060000136029,
+   "max_abs_err_vs_enum_B50": 1.1102230246251565e-16,
+   "max_abs_err_vs_enum_point": 2.220446049250313e-16
+  },
+  {
+   "d": 9,
+   "coalitions": 510,
+   "seconds_one_patient_one_background_point": 0.0005603749887086451,
+   "seconds_one_patient_B50": 0.027109333022963256,
+   "ratio_B50_over_point": 48.37712883195465,
+   "enum_seconds_one_patient_one_background_point": 0.011388166982214898,
+   "enum_seconds_one_patient_B50": 0.46322066700668074,
+   "max_abs_err_vs_enum_B50": 2.7755575615628914e-17,
+   "max_abs_err_vs_enum_point": 1.1102230246251565e-16
+  },
+  {
+   "d": 11,
+   "coalitions": 2046,
+   "seconds_one_patient_one_background_point": 0.0009627499966882169,
+   "seconds_one_patient_B50": 0.04848483300884254,
+   "ratio_B50_over_point": 50.36077193001973,
+   "enum_seconds_one_patient_one_background_point": 0.0505198750179261,
+   "enum_seconds_one_patient_B50": 2.2455206669983454,
+   "max_abs_err_vs_enum_B50": 3.8163916471489756e-17,
+   "max_abs_err_vs_enum_point": 7.632783294297951e-17
+  },
+  {
+   "d": 13,
+   "coalitions": 8190,
+   "seconds_one_patient_one_background_point": 0.001567625004099682,
+   "seconds_one_patient_B50": 0.07654216699302197,
+   "ratio_B50_over_point": 48.82683472950959
+  }
+ ]
+}

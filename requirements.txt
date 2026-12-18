@@ -1,0 +1,16 @@
+# Reproducibility environment (Python 3.12.3), versions actually used in this study.
+# Note: these differ from the original implementation-plan pins (Qiskit 1.4 / Py3.10),
+# because the sandbox runs Python 3.12. Quantum kernels are computed as exact
+# statevector overlaps, which are identical across Qiskit 1.x/2.x.
+qiskit==2.4.2
+qiskit-aer==0.17.2
+scikit-survival==0.27.0
+scikit-learn==1.8.0
+lifelines==0.30.3
+shap==0.52.0
+xgboost==3.3.0
+numpy==2.4.4
+pandas==2.3.3
+matplotlib==3.10.8
+scipy==1.17.1
+pylatexenc==2.10

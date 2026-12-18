@@ -1,0 +1,27 @@
+d,method,budget,rel_MAE,seconds_per_patient,exact_seconds_per_patient,source
+d7,permutation,10,0.409552,0.019189,0.032069,r5b.json
+d7,permutation,50,0.181123,0.09628,0.032069,r5b.json
+d7,permutation,200,0.091517,0.385297,0.032069,r5b.json
+d7,permutation,1000,0.040311,1.933054,0.032069,r5b.json
+d7,KernelSHAP,64,0.162503,0.011777,0.032069,r5b.json
+d7,KernelSHAP,256,4e-06,0.022505,0.032069,r5b.json
+d7,KernelSHAP,1024,4e-06,0.02186,0.032069,r5b.json
+d7,KernelSHAP,4096,4e-06,0.021804,0.032069,r5b.json
+d9,permutation,10,0.553556,0.076214,0.395448,r5b.json
+d9,permutation,50,0.255854,0.392137,0.395448,r5b.json
+d9,permutation,200,0.125982,1.557448,0.395448,r5b.json
+d9,permutation,1000,0.053477,7.609515,0.395448,r5b.json
+d9,KernelSHAP,64,0.302726,0.035013,0.395448,r5b.json
+d9,KernelSHAP,256,0.078691,0.137978,0.395448,r5b.json
+d9,KernelSHAP,1024,0.0,0.274185,0.395448,r5b.json
+d9,KernelSHAP,4096,0.0,0.272875,0.395448,r5b.json
+d11,permutation,200,0.149948,9.771205,10.106985,P2B_sampling_d11.json
+d11,permutation,500,0.092627,22.384024,10.106985,P2B_sampling_d11.json
+d11,permutation,1000,0.070751,34.87991,10.106985,P2B_sampling_d11.json
+d11,permutation,5000,0.029142,173.309496,10.106985,P2B_sampling_d11.json
+d11,KernelSHAP (shap default l1_reg),256,0.213809,0.554667,10.106985,P2B_sampling_d11.json
+d11,KernelSHAP (shap default l1_reg),1024,0.077621,2.193873,10.106985,P2B_sampling_d11.json
+d11,KernelSHAP (shap default l1_reg),4096,0.063247,4.375926,10.106985,P2B_sampling_d11.json
+d11,KernelSHAP (l1_reg=0),256,0.191085,0.540258,10.106985,P2B_sampling_d11_kshap_l1reg0.json
+d11,KernelSHAP (l1_reg=0),1024,0.044193,2.178701,10.106985,P2B_sampling_d11_kshap_l1reg0.json
+d11,KernelSHAP (l1_reg=0),4096,0.0,4.410691,10.106985,P2B_sampling_d11_kshap_l1reg0.json

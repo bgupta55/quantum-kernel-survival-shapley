@@ -1,0 +1,11 @@
+{
+  "n_patients": 194,
+  "n_events": 46,
+  "n_censored": 148,
+  "event_rate": 0.23711340206185566,
+  "time_min": 1.0,
+  "time_max": 125.0,
+  "time_median": 39.5,
+  "n_features_raw": 32,
+  "seed": 42
+}

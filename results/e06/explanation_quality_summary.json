@@ -1,0 +1,218 @@
+{
+  "gbsg2": {
+    "agreement": {
+      "QK_ZZ_vs_QK_ZZ": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "QK_ZZ_vs_RBF": {
+        "mean_rho": 0.65,
+        "std_rho": 0.45
+      },
+      "QK_ZZ_vs_XGBoost": {
+        "mean_rho": 0.77,
+        "std_rho": 0.3034798181098704
+      },
+      "QK_Z_vs_QK_ZZ": {
+        "mean_rho": 0.62,
+        "std_rho": 0.5344155686354956
+      },
+      "QK_Z_vs_QK_Z": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "QK_Z_vs_RBF": {
+        "mean_rho": 0.5,
+        "std_rho": 0.5477225575051661
+      },
+      "QK_Z_vs_XGBoost": {
+        "mean_rho": 0.66,
+        "std_rho": 0.4521061822182927
+      },
+      "RBF_vs_RBF": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "RBF_vs_XGBoost": {
+        "mean_rho": 0.72,
+        "std_rho": 0.4261455150532503
+      },
+      "Cox_vs_QK_ZZ": {
+        "mean_rho": 0.67,
+        "std_rho": 0.45398237851264667
+      },
+      "Cox_vs_QK_Z": {
+        "mean_rho": 0.53,
+        "std_rho": 0.5866003750424986
+      },
+      "Cox_vs_RBF": {
+        "mean_rho": 0.68,
+        "std_rho": 0.42142615011410955
+      },
+      "Cox_vs_Cox": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "Cox_vs_XGBoost": {
+        "mean_rho": 0.69,
+        "std_rho": 0.422965719651132
+      },
+      "XGBoost_vs_XGBoost": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      }
+    },
+    "faithfulness": {
+      "QK_ZZ": {
+        "deletion_aopc": 0.4026488911600135,
+        "mean_abs_phi": 0.19834564668078117
+      },
+      "QK_Z": {
+        "deletion_aopc": 0.3679803044001524,
+        "mean_abs_phi": 0.16820846664007666
+      },
+      "RBF": {
+        "deletion_aopc": 0.3729444448226439,
+        "mean_abs_phi": 0.1802455111874617
+      },
+      "Cox": {
+        "deletion_aopc": 0.3706945100879993,
+        "mean_abs_phi": 0.19684317946937815
+      },
+      "XGBoost": {
+        "deletion_aopc": 0.5224905014038086,
+        "mean_abs_phi": 0.2554164230823517
+      }
+    },
+    "stability": {
+      "QK_ZZ": {
+        "perturbation_stability_rho": 0.95,
+        "attribution_diff_mae": 0.025236788662571858
+      },
+      "QK_Z": {
+        "perturbation_stability_rho": 0.98,
+        "attribution_diff_mae": 0.009970484451667278
+      },
+      "RBF": {
+        "perturbation_stability_rho": 0.98,
+        "attribution_diff_mae": 0.006950349974950362
+      },
+      "Cox": {
+        "perturbation_stability_rho": 0.97,
+        "attribution_diff_mae": 0.00695107312546914
+      },
+      "XGBoost": {
+        "perturbation_stability_rho": 0.7,
+        "attribution_diff_mae": 0.12161019444465637
+      }
+    }
+  },
+  "metabric": {
+    "agreement": {
+      "QK_ZZ_vs_QK_ZZ": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "QK_ZZ_vs_RBF": {
+        "mean_rho": 0.42,
+        "std_rho": 0.6352952069707437
+      },
+      "QK_ZZ_vs_XGBoost": {
+        "mean_rho": 0.43,
+        "std_rho": 0.5916924876994806
+      },
+      "QK_Z_vs_QK_ZZ": {
+        "mean_rho": 0.38,
+        "std_rho": 0.6368673331236263
+      },
+      "QK_Z_vs_QK_Z": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "QK_Z_vs_RBF": {
+        "mean_rho": 0.43,
+        "std_rho": 0.6634003316248794
+      },
+      "QK_Z_vs_XGBoost": {
+        "mean_rho": 0.23,
+        "std_rho": 0.7156116265125938
+      },
+      "RBF_vs_RBF": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "RBF_vs_XGBoost": {
+        "mean_rho": 0.56,
+        "std_rho": 0.38262252939417984
+      },
+      "Cox_vs_QK_ZZ": {
+        "mean_rho": 0.41,
+        "std_rho": 0.63
+      },
+      "Cox_vs_QK_Z": {
+        "mean_rho": 0.01,
+        "std_rho": 0.7515982969645421
+      },
+      "Cox_vs_RBF": {
+        "mean_rho": 0.5,
+        "std_rho": 0.6244997998398398
+      },
+      "Cox_vs_Cox": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      },
+      "Cox_vs_XGBoost": {
+        "mean_rho": 0.41,
+        "std_rho": 0.63
+      },
+      "XGBoost_vs_XGBoost": {
+        "mean_rho": 1.0,
+        "std_rho": 0.0
+      }
+    },
+    "faithfulness": {
+      "QK_ZZ": {
+        "deletion_aopc": 0.24732926346838474,
+        "mean_abs_phi": 0.15202213545453996
+      },
+      "QK_Z": {
+        "deletion_aopc": 0.22844334091317836,
+        "mean_abs_phi": 0.1422977335266946
+      },
+      "RBF": {
+        "deletion_aopc": 0.3031507588473815,
+        "mean_abs_phi": 0.18084345118702097
+      },
+      "Cox": {
+        "deletion_aopc": 0.3214705723107692,
+        "mean_abs_phi": 0.1322583440910215
+      },
+      "XGBoost": {
+        "deletion_aopc": 0.46305233240127563,
+        "mean_abs_phi": 0.19468526542186737
+      }
+    },
+    "stability": {
+      "QK_ZZ": {
+        "perturbation_stability_rho": 0.91,
+        "attribution_diff_mae": 0.03648098903772905
+      },
+      "QK_Z": {
+        "perturbation_stability_rho": 0.95,
+        "attribution_diff_mae": 0.011324951035579655
+      },
+      "RBF": {
+        "perturbation_stability_rho": 0.95,
+        "attribution_diff_mae": 0.009920952456344013
+      },
+      "Cox": {
+        "perturbation_stability_rho": 0.98,
+        "attribution_diff_mae": 0.005910621972284215
+      },
+      "XGBoost": {
+        "perturbation_stability_rho": 0.87,
+        "attribution_diff_mae": 0.03258155286312103
+      }
+    }
+  }
+}

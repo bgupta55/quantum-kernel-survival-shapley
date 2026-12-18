@@ -1,0 +1,9 @@
+{
+  "tac_logrank_p": 8.980586650640229e-05,
+  "tac_logrank_stat": 15.339770427997372,
+  "c_tac_vs_ttr": 0.5731108930323847,
+  "best_raw_ttr_feature": "radius_mean",
+  "best_raw_ttr_cindex": 0.6683022571148185,
+  "tac_mi_rank": 18,
+  "n_features_ranked": 36
+}

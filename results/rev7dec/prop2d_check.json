@@ -1,0 +1,96 @@
+{
+ "alpha": [
+  {
+   "offdiag_weight": 0.9,
+   "||alpha||_2": 48.922373234805036,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 4.365178911771134
+  },
+  {
+   "offdiag_weight": 0.5,
+   "||alpha||_2": 16.395789127888083,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 0.8275230514145785
+  },
+  {
+   "offdiag_weight": 0.2,
+   "||alpha||_2": 11.145755487030232,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 0.2337482930460092
+  },
+  {
+   "offdiag_weight": 0.05,
+   "||alpha||_2": 9.528036166568896,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 0.0760045278085212
+  },
+  {
+   "offdiag_weight": 0.01,
+   "||alpha||_2": 9.218375011911291,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 0.031203930459820308
+  },
+  {
+   "offdiag_weight": 0.001,
+   "||alpha||_2": 9.183542528937279,
+   "bound ||y||/lam": 100.96551975487,
+   "||alpha - y/(1+lam)||/||y/(1+lam)||": 0.004568915745951315
+  }
+ ],
+ "shots": [
+  {
+   "m": 3,
+   "p": 0.125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 2684,
+   "s_Chernoff_sufficient": 8854,
+   "s_Hoeffding_additive_2^-m": 119,
+   "ratio exact/2^m": 335.5,
+   "ratio Hoeffding/4^m": 1.859375
+  },
+  {
+   "m": 5,
+   "p": 0.03125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 11957,
+   "s_Chernoff_sufficient": 35414,
+   "s_Hoeffding_additive_2^-m": 1889,
+   "ratio exact/2^m": 373.65625,
+   "ratio Hoeffding/4^m": 1.8447265625
+  },
+  {
+   "m": 7,
+   "p": 0.0078125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 48757,
+   "s_Chernoff_sufficient": 141653,
+   "s_Hoeffding_additive_2^-m": 30220,
+   "ratio exact/2^m": 380.9140625,
+   "ratio Hoeffding/4^m": 1.844482421875
+  },
+  {
+   "m": 9,
+   "p": 0.001953125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 195026,
+   "s_Chernoff_sufficient": 566612,
+   "s_Hoeffding_additive_2^-m": 483509,
+   "ratio exact/2^m": 380.91015625,
+   "ratio Hoeffding/4^m": 1.8444404602050781
+  },
+  {
+   "m": 11,
+   "p": 0.00048828125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 780102,
+   "s_Chernoff_sufficient": 2266448,
+   "s_Hoeffding_additive_2^-m": 7736141,
+   "ratio exact/2^m": 380.9091796875,
+   "ratio Hoeffding/4^m": 1.8444397449493408
+  },
+  {
+   "m": 13,
+   "p": 0.0001220703125,
+   "s_exact_binomial_(eps=0.1,delta=0.05)": 3120408,
+   "s_Chernoff_sufficient": 9065791,
+   "s_Hoeffding_additive_2^-m": 123778255,
+   "ratio exact/2^m": 380.9091796875,
+   "ratio Hoeffding/4^m": 1.8444397300481796
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "definition": {
+  "K_hw": "readout-mitigated measured entries, 150 per target x 2 targets = 300 per map",
+  "K_ex": "exact statevector entries",
+  "slope": "OLS slope of K_hw on K_ex with intercept over the 300 entries",
+  "share": "1 - sum(phi_hw - slope*phi_ex)^2 / sum(phi_hw - phi_ex)^2",
+  "share_bias": "1 - sum(phi_hw - phi_bias)^2 / err0, phi_bias = Shapley attribution of the rebuilt kernel slope*K_ex + intercept (full affine model)",
+  "share_a": "same as share but with slope replaced by the independently measured depolarising factor a from the identity circuits (H0)"
+ },
+ "maps": {
+  "Z": {
+   "n_entries": 300,
+   "slope": 1.0001827790644584,
+   "intercept": 0.0009246857055512276,
+   "a_from_identity_circuits": 0.996641030977886,
+   "err0": 0.055647284011563526,
+   "err1": 0.05568341185940379,
+   "share": -0.0006492293106841185,
+   "err_bias": 0.05568341185940376,
+   "share_bias": -0.0006492293106834524,
+   "share_with_a": 0.011766684631150603,
+   "max_abs_phi_bias_minus_slope_phi_ex": 3.920475055707584e-16,
+   "phi_ex": [
+    -0.02500587781502165,
+    -0.6318376368239259,
+    -0.12082318965455854,
+    0.025089723301945435,
+    0.5929637251222193,
+    -0.04499341519252668
+   ],
+   "phi_hw": [
+    -0.14204635722602194,
+    -0.6304992962863145,
+    -0.20530682881451856,
+    0.017343360448759282,
+    0.40706609815120676,
+    -0.031151453669864715
+   ],
+   "rms_err": 0.096304451274386,
+   "rms_resid_after_slope": 0.09633570803826567
+  },
+  "ZZ-lin": {
+   "n_entries": 300,
+   "slope": 0.9276079770739092,
+   "intercept": 0.00846792732053206,
+   "a_from_identity_circuits": 0.924540652091017,
+   "err0": 0.006482475491635102,
+   "err1": 0.003495600938460123,
+   "share": 0.46076141082665123,
+   "err_bias": 0.0034956009384601253,
+   "share_bias": 0.4607614108266509,
+   "share_with_a": 0.4749945182794777,
+   "max_abs_phi_bias_minus_slope_phi_ex": 2.7755575615628914e-17,
+   "phi_ex": [
+    -0.1453365556235329,
+    -0.03879463393809137,
+    0.15456505515574612,
+    -0.02732226864486766,
+    0.312208455660762,
+    -0.05842998803350721
+   ],
+   "phi_hw": [
+    -0.127299323042537,
+    -0.05188834073426976,
+    0.10290449946335786,
+    -0.0319094593187907,
+    0.25758972732056507,
+    -0.0761112706952478
+   ],
+   "rms_err": 0.03286963008521976,
+   "rms_resid_after_slope": 0.024137111600397023
+  },
+  "ZZ-full": {
+   "n_entries": 300,
+   "slope": 0.8067667214800213,
+   "intercept": 0.022588886586374066,
+   "a_from_identity_circuits": 0.8150874870885165,
+   "err0": 0.005813374639874674,
+   "err1": 0.0011972668285603445,
+   "share": 0.7940496006659988,
+   "err_bias": 0.0011972668285603416,
+   "share_bias": 0.7940496006659993,
+   "share_with_a": 0.7782680620098656,
+   "max_abs_phi_bias_minus_slope_phi_ex": 2.7755575615628914e-17,
+   "phi_ex": [
+    -0.06844030281542239,
+    -0.04530170838798174,
+    0.00665199882577569,
+    0.07800966793608799,
+    -0.1619183628603333,
+    -0.17458039698559116
+   ],
+   "phi_hw": [
+    -0.0388257345156727,
+    -0.023337238663740406,
+    0.023320695987120638,
+    0.06815723353725822,
+    -0.11115493113457334,
+    -0.13582382173943125
+   ],
+   "rms_err": 0.03112709066572791,
+   "rms_resid_after_slope": 0.014126021075544382
+  }
+ }
+}

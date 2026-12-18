@@ -1,0 +1,26 @@
+{
+  "qk_baseline_expected_value": -0.002887250991405632,
+  "bg_mean_pred": 0.03867383346924491,
+  "efficiency_max_abs_error_exact": 8.881784197001252e-16,
+  "efficiency_max_abs_error_kernelexplainer": 1.7763568394002505e-15,
+  "exact_vs_kernelexplainer_pearson": 0.969907917297563,
+  "qk_global_importance": {
+    "log_size": 0.41965666712337607,
+    "log_nodes": 0.3912241010498992,
+    "mean_worst_z": 0.40309704957174514
+  },
+  "xgb_top3": [
+    {
+      "feature": "tumor_size",
+      "mean_abs_shap": 0.4529739320278168
+    },
+    {
+      "feature": "fractal_dimension_mean",
+      "mean_abs_shap": 0.3003189265727997
+    },
+    {
+      "feature": "lymph_node_count",
+      "mean_abs_shap": 0.2672765254974365
+    }
+  ]
+}

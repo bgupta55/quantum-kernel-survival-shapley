@@ -1,0 +1,243 @@
+{
+ "env": {
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "machine": "arm64",
+  "cpu_count": 12,
+  "blas_threads_env": {
+   "OMP_NUM_THREADS": null,
+   "OPENBLAS_NUM_THREADS": null,
+   "VECLIB_MAXIMUM_THREADS": null
+  }
+ },
+ "rows": [
+  {
+   "kernel": "ZZ-lin1 (original e03 code, Qiskit SV)",
+   "d": 3,
+   "patients": 1,
+   "seconds": 0.09394716704264283,
+   "per_patient": 0.09394716704264283,
+   "all": [
+    2.1766415000893176,
+    0.09394716704264283,
+    0.07154170796275139
+   ]
+  },
+  {
+   "kernel": "ZZ-lin1 (original e03 code, Qiskit SV)",
+   "d": 7,
+   "patients": 1,
+   "seconds": 0.46736166696064174,
+   "per_patient": 0.46736166696064174,
+   "all": [
+    0.5230543331708759,
+    0.46442691679112613,
+    0.46736166696064174
+   ]
+  },
+  {
+   "kernel": "ZZ-lin1 (original e03 code, Qiskit SV)",
+   "d": 9,
+   "patients": 1,
+   "seconds": 2.3362912498414516,
+   "per_patient": 2.3362912498414516,
+   "all": [
+    2.3362912498414516
+   ]
+  },
+  {
+   "kernel": "ZZ-lin1 (original e03 code, Qiskit SV)",
+   "d": 11,
+   "patients": 1,
+   "seconds": 21.96831650007516,
+   "per_patient": 21.96831650007516,
+   "all": [
+    21.96831650007516
+   ]
+  },
+  {
+   "kernel": "ZZ-lin1 (numpy SV)",
+   "d": 3,
+   "patients": 1,
+   "seconds": 0.0003646661061793566,
+   "per_patient": 0.0003646661061793566,
+   "queries": 105300,
+   "queries_per_s": 288757299.391596
+  },
+  {
+   "kernel": "ZZ-lin1 (numpy SV)",
+   "d": 7,
+   "patients": 1,
+   "seconds": 0.025943625019863248,
+   "per_patient": 0.025943625019863248,
+   "queries": 1905300,
+   "queries_per_s": 73440006.88189268
+  },
+  {
+   "kernel": "ZZ-lin1 (numpy SV)",
+   "d": 9,
+   "patients": 1,
+   "seconds": 0.2768533749040216,
+   "per_patient": 0.2768533749040216,
+   "queries": 7665300,
+   "queries_per_s": 27687218.921052974
+  },
+  {
+   "kernel": "ZZ-lin1 (numpy SV)",
+   "d": 11,
+   "patients": 1,
+   "seconds": 4.841891541145742,
+   "per_patient": 4.841891541145742,
+   "queries": 30705300,
+   "queries_per_s": 6341591.863235783
+  },
+  {
+   "kernel": "ZZ-lin1 (numpy SV)",
+   "d": 13,
+   "patients": 1,
+   "seconds": 64.05549558391795,
+   "per_patient": 64.05549558391795,
+   "queries": 122865300,
+   "queries_per_s": 1918107.0863628928
+  },
+  {
+   "kernel": "ZZ-full2 (numpy SV)",
+   "d": 3,
+   "patients": 1,
+   "seconds": 0.00045950012281537056,
+   "per_patient": 0.00045950012281537056,
+   "queries": 105300,
+   "queries_per_s": 229162071.5024489
+  },
+  {
+   "kernel": "ZZ-full2 (numpy SV)",
+   "d": 7,
+   "patients": 1,
+   "seconds": 0.047683291835710406,
+   "per_patient": 0.047683291835710406,
+   "queries": 1905300,
+   "queries_per_s": 39957392.341212176
+  },
+  {
+   "kernel": "ZZ-full2 (numpy SV)",
+   "d": 9,
+   "patients": 1,
+   "seconds": 0.88211091584526,
+   "per_patient": 0.88211091584526,
+   "queries": 7665300,
+   "queries_per_s": 8689723.550983295
+  },
+  {
+   "kernel": "ZZ-full2 (numpy SV)",
+   "d": 11,
+   "patients": 1,
+   "seconds": 18.864827959099784,
+   "per_patient": 18.864827959099784,
+   "queries": 30705300,
+   "queries_per_s": 1627648.0266118066
+  },
+  {
+   "kernel": "Z2 (numpy SV)",
+   "d": 3,
+   "patients": 1,
+   "seconds": 0.0004183750133961439,
+   "per_patient": 0.0004183750133961439,
+   "queries": 105300,
+   "queries_per_s": 251688070.8176884
+  },
+  {
+   "kernel": "Z2 (numpy SV)",
+   "d": 7,
+   "patients": 1,
+   "seconds": 0.036184250144287944,
+   "per_patient": 0.036184250144287944,
+   "queries": 1905300,
+   "queries_per_s": 52655505.98402469
+  },
+  {
+   "kernel": "Z2 (numpy SV)",
+   "d": 9,
+   "patients": 1,
+   "seconds": 0.6167108330409974,
+   "per_patient": 0.6167108330409974,
+   "queries": 7665300,
+   "queries_per_s": 12429326.01362368
+  },
+  {
+   "kernel": "Z2 (numpy SV)",
+   "d": 11,
+   "patients": 1,
+   "seconds": 11.087967915926129,
+   "per_patient": 11.087967915926129,
+   "queries": 30705300,
+   "queries_per_s": 2769245.026033729
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 3,
+   "patients": 1,
+   "seconds_published_form": 0.0033442089334130287,
+   "seconds_per_bg_form": 0.002083082916215062,
+   "seconds_enum": 0.0029350409749895334,
+   "max_err_published_form": 0.054205501018836255,
+   "max_err_per_bg_form": 4.440892098500626e-16,
+   "rel_err_per_bg_form": 3.238194454095763e-16,
+   "eff_residual_per_bg_form": 4.440892098500626e-16
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 5,
+   "patients": 1,
+   "seconds_published_form": 0.007952916901558638,
+   "seconds_per_bg_form": 0.006588625023141503,
+   "seconds_enum": 0.018253833055496216,
+   "max_err_published_form": 0.050316110771602,
+   "max_err_per_bg_form": 1.3877787807814457e-16,
+   "rel_err_per_bg_form": 4.462861019664512e-16,
+   "eff_residual_per_bg_form": 2.7755575615628914e-16
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 7,
+   "patients": 1,
+   "seconds_published_form": 0.015823416877537966,
+   "seconds_per_bg_form": 0.014942833920940757,
+   "seconds_enum": 0.09802266699261963,
+   "max_err_published_form": 0.042863676237678616,
+   "max_err_per_bg_form": 1.1102230246251565e-16,
+   "rel_err_per_bg_form": 4.876096265279324e-16,
+   "eff_residual_per_bg_form": 0.0
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 9,
+   "patients": 1,
+   "seconds_published_form": 0.02813258278183639,
+   "seconds_per_bg_form": 0.029167208122089505,
+   "seconds_enum": 0.4745849999599159,
+   "max_err_published_form": 0.015973318763571203,
+   "max_err_per_bg_form": 2.7755575615628914e-17,
+   "rel_err_per_bg_form": 4.453875405360878e-16,
+   "eff_residual_per_bg_form": 4.163336342344337e-17
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 11,
+   "patients": 1,
+   "seconds_published_form": 0.04658479196950793,
+   "seconds_per_bg_form": 0.05036129103973508,
+   "seconds_enum": 2.3000110418070108,
+   "max_err_published_form": 0.008521633599414557,
+   "max_err_per_bg_form": 3.8163916471489756e-17,
+   "rel_err_per_bg_form": 1.5230663774535497e-15,
+   "eff_residual_per_bg_form": 4.163336342344337e-17
+  },
+  {
+   "kernel": "Z recursion",
+   "d": 13,
+   "patients": 1,
+   "seconds_published_form": 0.07024654210545123,
+   "seconds_per_bg_form": 0.080465333070606
+  }
+ ]
+}

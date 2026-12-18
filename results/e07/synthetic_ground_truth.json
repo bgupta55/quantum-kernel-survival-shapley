@@ -1,0 +1,90 @@
+{
+  "pairwise_product": {
+    "c_index": {
+      "QK_ZZ": 0.465,
+      "RBF": 0.775,
+      "Cox_linear": 0.5166666666666667,
+      "Cox_with_interactions": 0.66
+    },
+    "explanation_recovery_vs_truth": {
+      "QK_ZZ": {
+        "nrmse": 1.3801028582204922,
+        "spearman_rho": -0.025677585670474245
+      },
+      "RBF": {
+        "nrmse": 0.7830011646458417,
+        "spearman_rho": 0.6058953731276946
+      },
+      "Cox_linear": {
+        "nrmse": 1.3694256301140229,
+        "spearman_rho": 0.13520067558558158
+      }
+    }
+  },
+  "additive_nonlinear": {
+    "c_index": {
+      "QK_ZZ": 0.4531886024423338,
+      "RBF": 0.6784260515603799,
+      "Cox_linear": 0.5576662143826323,
+      "Cox_with_interactions": 0.5237449118046132
+    },
+    "explanation_recovery_vs_truth": {
+      "QK_ZZ": {
+        "nrmse": 1.3730491008866303,
+        "spearman_rho": 0.07565314013956176
+      },
+      "RBF": {
+        "nrmse": 0.6945995248730897,
+        "spearman_rho": 0.7542824125516691
+      },
+      "Cox_linear": {
+        "nrmse": 1.257420605448619,
+        "spearman_rho": 0.2643086359393751
+      }
+    }
+  },
+  "step_interactions": {
+    "c_index": {
+      "QK_ZZ": 0.44654088050314467,
+      "RBF": 0.6823899371069182,
+      "Cox_linear": 0.6933962264150944,
+      "Cox_with_interactions": 0.7342767295597484
+    },
+    "explanation_recovery_vs_truth": {
+      "QK_ZZ": {
+        "nrmse": 1.3817853652533458,
+        "spearman_rho": 0.028113811359601015
+      },
+      "RBF": {
+        "nrmse": 0.9714091137048576,
+        "spearman_rho": 0.5797165568195644
+      },
+      "Cox_linear": {
+        "nrmse": 0.7861431576468523,
+        "spearman_rho": 0.7825466960120233
+      }
+    }
+  },
+  "high_freq_periodic": {
+    "c_index": {
+      "QK_ZZ": 0.46439169139465875,
+      "RBF": 0.5415430267062314,
+      "Cox_linear": 0.5311572700296736,
+      "Cox_with_interactions": 0.5281899109792285
+    },
+    "explanation_recovery_vs_truth": {
+      "QK_ZZ": {
+        "nrmse": 1.3944307632095665,
+        "spearman_rho": 0.12173518823058803
+      },
+      "RBF": {
+        "nrmse": 1.3626185338605206,
+        "spearman_rho": 0.10246322058758167
+      },
+      "Cox_linear": {
+        "nrmse": 1.4151625800476948,
+        "spearman_rho": 0.026765634028179035
+      }
+    }
+  }
+}

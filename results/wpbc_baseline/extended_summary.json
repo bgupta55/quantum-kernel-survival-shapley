@@ -1,0 +1,23 @@
+{
+  "GBSG2": {
+    "QK": 0.507758799766352,
+    "best_classical": "RSF (full)",
+    "best": 0.6902580617486552,
+    "QK_minus_best": -0.18249926198230332,
+    "fold_diff_ci95": [
+      -0.19629256149827415,
+      -0.16515558564567157
+    ]
+  },
+  "SYNTH_INT": {
+    "QK": 0.5459628880718966,
+    "best_noninteraction_classical": "SurvSVM RBF (raw)",
+    "best_noninteraction": 0.7349298364755832,
+    "QK_minus_best": -0.1889669484036867,
+    "fold_diff_ci95": [
+      -0.246577223696542,
+      -0.12846099528448113
+    ],
+    "cox_with_interactions": 0.7724536957628371
+  }
+}

@@ -1,0 +1,127 @@
+{
+ "definition": "ZZ-full(2 rep) tuned at beta*; compare predictions at beta* and beta*/10 (same lambda, same training fold). rms_pred_diff in units of the standardised -log T surrogate; relative = rms_pred_diff / sd(prediction at beta*)",
+ "composite": {
+  "wpbc": {
+   "n_folds": 100,
+   "mean_offdiag_gram_at_beta_star": 0.4243027269355187,
+   "median_offdiag_gram": 0.14499671519806634,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.18404684169391708,
+   "mean_relative_rms_diff": 1.2650344173852146,
+   "mean_spearman_pred": 0.2945368202210307,
+   "mean_C_at_beta": 0.5644540379316166,
+   "mean_C_at_beta_over_10": 0.6097285750951762,
+   "frac_folds_gram_gt_0_95": 0.31,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "gbsg2": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.9631484483243474,
+   "median_offdiag_gram": 0.9769881407232927,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.18567597694743268,
+   "mean_relative_rms_diff": 0.6887485183713531,
+   "mean_spearman_pred": 0.9599122810803145,
+   "mean_C_at_beta": 0.6585374576907832,
+   "mean_C_at_beta_over_10": 0.6556249801796131,
+   "frac_folds_gram_gt_0_95": 0.74,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "metabric": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.8933622090366633,
+   "median_offdiag_gram": 0.9973354764769491,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.14452378213035946,
+   "mean_relative_rms_diff": 0.637736721020301,
+   "mean_spearman_pred": 0.7719376056252969,
+   "mean_C_at_beta": 0.6013401653506651,
+   "mean_C_at_beta_over_10": 0.5875447061590973,
+   "frac_folds_gram_gt_0_95": 0.66,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "rotterdam": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.9300209316084747,
+   "median_offdiag_gram": 0.9886360906994408,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.10352155347029621,
+   "mean_relative_rms_diff": 0.2348630255540646,
+   "mean_spearman_pred": 0.9732689917938415,
+   "mean_C_at_beta": 0.6734296758590148,
+   "mean_C_at_beta_over_10": 0.6726446658521767,
+   "frac_folds_gram_gt_0_95": 0.58,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  }
+ },
+ "matched": {
+  "wpbc": {
+   "n_folds": 100,
+   "mean_offdiag_gram_at_beta_star": 0.8857203527007071,
+   "median_offdiag_gram": 0.9983964611429351,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.29488832569438383,
+   "mean_relative_rms_diff": 0.9590038816677324,
+   "mean_spearman_pred": 0.6497090491301017,
+   "mean_C_at_beta": 0.6424723202363345,
+   "mean_C_at_beta_over_10": 0.656455650252831,
+   "frac_folds_gram_gt_0_95": 0.8,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "gbsg2": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.8892687988865461,
+   "median_offdiag_gram": 0.9523463004172422,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.2520643326261444,
+   "mean_relative_rms_diff": 0.9072930595050055,
+   "mean_spearman_pred": 0.6292113943769472,
+   "mean_C_at_beta": 0.6549791066404634,
+   "mean_C_at_beta_over_10": 0.5678250146541578,
+   "frac_folds_gram_gt_0_95": 0.64,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "metabric": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.7059912992761057,
+   "median_offdiag_gram": 0.7635237773017184,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.1888007250298136,
+   "mean_relative_rms_diff": 0.6685205727396151,
+   "mean_spearman_pred": 0.8674285461341996,
+   "mean_C_at_beta": 0.632093697045643,
+   "mean_C_at_beta_over_10": 0.6134557414585339,
+   "frac_folds_gram_gt_0_95": 0.3,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  },
+  "rotterdam": {
+   "n_folds": 50,
+   "mean_offdiag_gram_at_beta_star": 0.8766407410928119,
+   "median_offdiag_gram": 0.9894348365218487,
+   "rms_pred_diff_beta_vs_beta_over_10": 0.18709248817818377,
+   "mean_relative_rms_diff": 0.4195479552220654,
+   "mean_spearman_pred": 0.9084306744299303,
+   "mean_C_at_beta": 0.6755525727064772,
+   "mean_C_at_beta_over_10": 0.6598961903381013,
+   "frac_folds_gram_gt_0_95": 0.56,
+   "at_lower_edge_folds": {
+    "n": 0,
+    "rms_rel": null
+   }
+  }
+ }
+}

@@ -1,0 +1,108 @@
+{
+  "dataset": "WPBC",
+  "n_samples": 194,
+  "n_events": 46,
+  "median_tac_threshold": 1.7765005924771233,
+  "logrank_test": {
+    "test_statistic": 15.339770427997369,
+    "p_value": 8.980586650640248e-05,
+    "p_value_formatted": "8.98e-05"
+  },
+  "cox_hazard_ratio": {
+    "hr": 3.447,
+    "hr_ci95": [
+      1.783,
+      6.663
+    ],
+    "p_value": 0.0002
+  },
+  "horizons": {
+    "t_60m": {
+      "time_months": 60.0,
+      "high_tac": {
+        "recurrence_free_prob": 0.634,
+        "recurrence_free_ci95": [
+          0.5168,
+          0.7301
+        ],
+        "cumulative_recurrence_prob": 0.366
+      },
+      "low_tac": {
+        "recurrence_free_prob": 0.8426,
+        "recurrence_free_ci95": [
+          0.7292,
+          0.9113
+        ],
+        "cumulative_recurrence_prob": 0.1574
+      }
+    },
+    "t_120m": {
+      "time_months": 120.0,
+      "high_tac": {
+        "recurrence_free_prob": 0.4928,
+        "recurrence_free_ci95": [
+          0.3376,
+          0.6306
+        ],
+        "cumulative_recurrence_prob": 0.5072
+      },
+      "low_tac": {
+        "recurrence_free_prob": 0.8075,
+        "recurrence_free_ci95": [
+          0.6703,
+          0.892
+        ],
+        "cumulative_recurrence_prob": 0.1925
+      }
+    },
+    "t_last": {
+      "time_months": 125.0,
+      "high_tac": {
+        "recurrence_free_prob": 0.4928,
+        "recurrence_free_ci95": [
+          0.3376,
+          0.6306
+        ],
+        "cumulative_recurrence_prob": 0.5072
+      },
+      "low_tac": {
+        "recurrence_free_prob": 0.8075,
+        "recurrence_free_ci95": [
+          0.6703,
+          0.892
+        ],
+        "cumulative_recurrence_prob": 0.1925
+      }
+    }
+  },
+  "number_at_risk": {
+    "time_months": [
+      0,
+      24,
+      48,
+      72,
+      96,
+      120
+    ],
+    "high_tac": [
+      97,
+      58,
+      38,
+      22,
+      8,
+      1
+    ],
+    "low_tac": [
+      97,
+      71,
+      51,
+      29,
+      16,
+      3
+    ]
+  },
+  "cross_validated_stratification": {
+    "logrank_p_value": 0.0005269570196353785,
+    "logrank_stat": 12.01777039106124
+  }
+}

@@ -1,0 +1,88 @@
+{
+ "setting": {
+  "d": 11,
+  "n_anchors": 300,
+  "background": 50,
+  "kernel": "ZZ-linear, 1 rep, beta 0.5",
+  "alpha": "N(0,1), seed 42",
+  "exact_patients": 20,
+  "sampled_patients": 5,
+  "seeds": 3
+ },
+ "exact": {
+  "seconds_per_patient": 10.10698492704978,
+  "coalitions": 2046,
+  "model_evals_per_patient": 102400,
+  "mean_abs_phi": 0.003202610690075312
+ },
+ "perm": {
+  "200": {
+   "rel_l2_err_mean": 0.16240854511247252,
+   "rel_l2_err_p95": 0.2143733624517993,
+   "rel_mae": 0.14994776580977237,
+   "seconds_per_patient": 9.771205355729519,
+   "model_evals": 120000,
+   "n_runs": 15,
+   "speedup_vs_exact": 1.0343641914273525
+  },
+  "500": {
+   "rel_l2_err_mean": 0.09881095969974249,
+   "rel_l2_err_p95": 0.12836007921223855,
+   "rel_mae": 0.09262679636173674,
+   "seconds_per_patient": 22.384023758336358,
+   "model_evals": 300000,
+   "n_runs": 15,
+   "speedup_vs_exact": 0.4515267244248564
+  },
+  "1000": {
+   "rel_l2_err_mean": 0.07447712686220931,
+   "rel_l2_err_p95": 0.10251837117207174,
+   "rel_mae": 0.07075117589256273,
+   "seconds_per_patient": 34.87990971386704,
+   "model_evals": 600000,
+   "n_runs": 15,
+   "speedup_vs_exact": 0.28976522617062833
+  },
+  "5000": {
+   "rel_l2_err_mean": 0.03068036160724787,
+   "rel_l2_err_p95": 0.04024023039748631,
+   "rel_mae": 0.029142006678302607,
+   "seconds_per_patient": 173.30949561659946,
+   "model_evals": 3000000,
+   "n_runs": 5,
+   "speedup_vs_exact": 0.0583175485629983
+  }
+ },
+ "kshap": {
+  "256": {
+   "rel_l2_err_mean": 0.22734511789675824,
+   "rel_l2_err_p95": 0.3235347623431252,
+   "rel_mae": 0.2138091723461436,
+   "seconds_per_patient": 0.5546666332695167,
+   "n_runs": 15,
+   "coalitions_total": 2046,
+   "note": "sampled",
+   "speedup_vs_exact": 18.221728730054544
+  },
+  "1024": {
+   "rel_l2_err_mean": 0.09905000285895431,
+   "rel_l2_err_p95": 0.20950391678353109,
+   "rel_mae": 0.07762093643590125,
+   "seconds_per_patient": 2.193873127864208,
+   "n_runs": 15,
+   "coalitions_total": 2046,
+   "note": "sampled",
+   "speedup_vs_exact": 4.606914045612651
+  },
+  "4096": {
+   "rel_l2_err_mean": 0.08939200160717371,
+   "rel_l2_err_p95": 0.2035191687109674,
+   "rel_mae": 0.0632472383606227,
+   "seconds_per_patient": 4.375926394535539,
+   "n_runs": 15,
+   "coalitions_total": 2046,
+   "note": "nsamples >= 2^d-2: shap enumerates all coalitions (exact)",
+   "speedup_vs_exact": 2.3096789149997883
+  }
+ }
+}

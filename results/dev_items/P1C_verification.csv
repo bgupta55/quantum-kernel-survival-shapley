@@ -1,0 +1,590 @@
+row,manuscript_value,source_value,status,source_file
+Table 2 wpbc n,194,194.0,OK,data/* via experiments/common.py
+Table 2 wpbc events,46,46.0,OK,data/* via experiments/common.py
+Table 2 wpbc event rate %,23.7,23.711340206185564,OK,data/*
+"Table 2 wpbc median follow-up (reverse KM, months)",58.0,58.0,OK,data/* (lifelines KM on censoring indicator)
+Table 2 gbsg2 n,686,686.0,OK,data/* via experiments/common.py
+Table 2 gbsg2 events,299,299.0,OK,data/* via experiments/common.py
+Table 2 gbsg2 event rate %,43.6,43.58600583090379,OK,data/*
+"Table 2 gbsg2 median follow-up (reverse KM, months)",54.0,54.04517453798768,OK,data/* (lifelines KM on censoring indicator)
+Table 2 metabric n,1903,1903.0,OK,data/* via experiments/common.py
+Table 2 metabric events,1103,1103.0,OK,data/* via experiments/common.py
+Table 2 metabric event rate %,58.0,57.961114030478186,OK,data/*
+"Table 2 metabric median follow-up (reverse KM, months)",196.6,196.63333129882812,OK,data/* (lifelines KM on censoring indicator)
+Table 2 rotterdam n,2982,2982.0,OK,data/* via experiments/common.py
+Table 2 rotterdam events,1518,1518.0,OK,data/* via experiments/common.py
+Table 2 rotterdam event rate %,50.9,50.905432595573444,OK,data/*
+"Table 2 rotterdam median follow-up (reverse KM, months)",106.6,106.61190965092402,OK,data/* (lifelines KM on censoring indicator)
+Table 2 total analysed n,5765,5765.0,OK,sum
+Table 2 total events,2966,2966.0,OK,sum
+Table 2 total event rate %,51.45,51.448395490026016,OK,sum
+Table 4 original code d=3 (s),0.094,0.09394716704264283,OK,r1_timing.json
+Table 4 original code d=7 (s),0.467,0.46736166696064174,OK,r1_timing.json
+Table 4 original code d=9 (s),2.34,2.3362912498414516,CORRECT,r1_timing.json
+Table 4 original code d=11 (s),22.0,21.96831650007516,OK,r1_timing.json
+Table 4 NumPy d=3 (s),0.00036,0.0003646661061793566,OK,r1_timing.json
+Table 4 NumPy d=7 (s),0.0259,0.025943625019863248,OK,r1_timing.json
+Table 4 NumPy d=9 (s),0.277,0.2768533749040216,OK,r1_timing.json
+Table 4 NumPy d=11 (s),4.84,4.841891541145742,OK,r1_timing.json
+Table 4 NumPy d=13 (s),64.06,64.05549558391795,OK,r1_timing.json
+Table 4 Z recursion d=3 (s per background point),0.0021,0.002083082916215062,OK,r1_timing.json
+Table 4 Z recursion d=7 (s per background point),0.0149,0.014942833920940757,OK,r1_timing.json
+Table 4 Z recursion d=9 (s per background point),0.0292,0.029167208122089505,OK,r1_timing.json
+Table 4 Z recursion d=11 (s per background point),0.0504,0.05036129103973508,OK,r1_timing.json
+Table 4 Z recursion d=13 (s per background point),0.0805,0.080465333070606,OK,r1_timing.json
+Table 4 Z recursion max error d=3 <= 4.4e-16,1,1.0,OK,r1_timing.json
+Table 4 Z recursion max error d=5 <= 4.4e-16,1,1.0,OK,r1_timing.json
+Table 4 Z recursion max error d=7 <= 4.4e-16,1,1.0,OK,r1_timing.json
+Table 4 Z recursion max error d=9 <= 4.4e-16,1,1.0,OK,r1_timing.json
+Table 4 Z recursion max error d=11 <= 4.4e-16,1,1.0,OK,r1_timing.json
+Table 4 coalitions d=3,6,6.0,OK,2^d-2
+Table 4 coalitions d=7,126,126.0,OK,2^d-2
+Table 4 coalitions d=9,510,510.0,OK,2^d-2
+Table 4 coalitions d=11,2046,2046.0,OK,2^d-2
+Table 4 coalitions d=13,8190,8190.0,OK,2^d-2
+Table 4 marginal queries d=3,90300,90300.0,OK,"(2^d-2) n |B| + n, n=300, |B|=50"
+Table 4 marginal queries d=7,1890300,1890300.0,OK,"(2^d-2) n |B| + n, n=300, |B|=50"
+Table 4 marginal queries d=9,7650300,7650300.0,OK,"(2^d-2) n |B| + n, n=300, |B|=50"
+Table 4 marginal queries d=11,30690300,30690300.0,OK,"(2^d-2) n |B| + n, n=300, |B|=50"
+Table 4 marginal queries d=13,122850300,122850300.0,OK,"(2^d-2) n |B| + n, n=300, |B|=50"
+"Table 4 environment (Python 3.11, NumPy 2.4, Apple arm64)",3.11 / 2.4 / arm64,3.11.15 / 2.4.6 / arm64 (12 CPUs),OK,r1_timing.json env
+Table 5 GBSG2 d=3 full circuits,165249,165249.0,OK,formula (2^d-2) n |B| + n
+Table 5 GBSG2 d=3 shared full n|B|,27450,27450.0,OK,formula
+Table 5 GBSG2 d=3 pruned circuits,14030,14030.0,OK,formula
+Table 5 GBSG2 d=3 shared pruned n|B|,2300,2300.0,OK,formula
+Table 5 GBSG2 d=3 circuit reduction,11.8,11.778260869565218,OK,formula
+Table 5 METABRIC d=3 full circuits,458122,458122.0,OK,formula (2^d-2) n |B| + n
+Table 5 METABRIC d=3 shared full n|B|,76100,76100.0,OK,formula
+Table 5 METABRIC d=3 pruned circuits,35258,35258.0,OK,formula
+Table 5 METABRIC d=3 shared pruned n|B|,5780,5780.0,OK,formula
+Table 5 METABRIC d=3 circuit reduction,13.0,12.993419933064837,OK,formula
+Table 5 Rotterdam d=3 full circuits,717885,717885.0,OK,formula (2^d-2) n |B| + n
+Table 5 Rotterdam d=3 shared full n|B|,119250,119250.0,OK,formula
+Table 5 Rotterdam d=3 pruned circuits,50874,50874.0,OK,formula
+Table 5 Rotterdam d=3 shared pruned n|B|,8340,8340.0,OK,formula
+Table 5 Rotterdam d=3 circuit reduction,14.1,14.111039037622362,OK,formula
+Table 5 METABRIC d=9 full circuits,38812522,38812522.0,OK,formula (2^d-2) n |B| + n
+Table 5 METABRIC d=9 shared full n|B|,76100,76100.0,OK,formula
+Table 5 METABRIC d=9 pruned circuits,4269537,4269537.0,OK,formula
+Table 5 METABRIC d=9 shared pruned n|B|,8370,8370.0,OK,formula
+Table 5 METABRIC d=9 circuit reduction,9.1,9.090569305290012,OK,formula
+Table 5 caption total-shot reduction GBSG2 (4096 vs 2048 shots),23.6,23.556521739130435,OK,formula
+Table 5 caption total-shot reduction METABRIC d=3 (4096 vs 2048 shots),26.0,25.986839866129674,OK,formula
+Table 5 caption total-shot reduction Rotterdam (4096 vs 2048 shots),28.2,28.222078075244724,OK,formula
+Table 5 caption total-shot reduction METABRIC d=9 (4096 vs 2048 shots),18.2,18.181138610580025,OK,formula
+"Sec 4.2 shots at 2,048/circuit GBSG2 full",340000000.0,338429952.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit GBSG2 pruned",29000000.0,28733440.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit METABRIC full",940000000.0,938233856.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit METABRIC pruned",72000000.0,72208384.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit Rotterdam full",1500000000.0,1470228480.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit Rotterdam pruned",100000000.0,104189952.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit METABRIC-9d full",79000000000.0,79488045056.0,OK,formula
+"Sec 4.2 shots at 2,048/circuit METABRIC-9d pruned",8700000000.0,8744011776.0,OK,formula
+Table 5 GBSG2 anchors 549 vs pruning experiment n_train,549,548,NOTE (549 = round(0.8*686) in the cost table; the pruning run used a random 80/20 split with 548 training rows; 230 anchors = 0.42*548; no effect on any reported figure),r5.json; work/r5.py
+Sec 4.2 median error range low (SD),0.4,0.4111014542484095,OK,"r5.json (refit, B=50)"
+Sec 4.2 median error range high (SD),1.0,1.0205246219487158,OK,r5.json
+Sec 4.2 top-1 agreement low (%),53,53.0,OK,r5.json
+Sec 4.2 top-1 agreement high (%),79,79.0,OK,r5.json
+Sec 4.2 Spearman low,0.6,0.605,OK,r5.json
+Sec 4.2 Spearman high,0.8,0.81,OK,r5.json
+Sec 4.2 prediction correlation low,0.49,0.4934357310954262,OK,r5.json
+Sec 4.2 prediction correlation high,0.81,0.8068934734049231,OK,r5.json
+Sec 4.2 'without refitting errors exceeded 40 SD',>40,min 40.2 SD,OK,r5.json (norefit_B50)
+Sec 4.2 d=7 perm 200 rel. error %,9,9.151701905802138,OK,r5b.json
+Sec 4.2 d=7 perm 200 time (s),0.385,0.385297136658337,OK,r5b.json
+Sec 4.2 d=7 exact time (s),0.032,0.03206861526705325,OK,r5b.json
+Sec 4.2 d=9 perm 200 rel. error %,13,12.598194533784113,OK,r5b.json
+Sec 4.2 d=9 perm 1000 rel. error %,5,5.347704391469678,OK,r5b.json
+Sec 4.2 d=9 perm 200 time (s),1.6,1.5574480568640865,OK,r5b.json
+Sec 4.2 d=9 perm 1000 time (s),7.6,7.60951499350951,OK,r5b.json
+Sec 4.2 d=9 exact time (s),0.4,0.395448198596326,OK,r5b.json
+Sec 4.2 KernelSHAP 256 d=9 rel. error %,8,7.869136063963522,OK,r5b.json
+Sec 4.2 KernelSHAP 256 d=9 time (s),0.14,0.13797782755922527,OK,r5b.json
+Sec 4.2 'perm. sampling 4 to 19 times slower' low,4,3.9384376067266684,OK,r5b.json
+Sec 4.2 'perm. sampling 4 to 19 times slower' high,19,19.24276054492111,OK,r5b.json
+Sec 4.2 KernelSHAP full-budget 1.4x faster than enumeration,1.4,1.4491899923685185,OK,r5b.json
+Table 6 tuned RBF C,0.6562,0.6562486122056284,OK,e3_summary.json
+Table 6 lifted m=3 C tuned,0.6613,0.6613342904541962,OK,e3_summary.json
+Table 6 lifted m=3 C fixed,0.6212,0.6212193432271665,OK,e3_summary.json
+Table 6 lifted m=3 Tuned-RBF,0.0051,0.005085678248567858,OK,e3_summary.json
+Table 6 lifted m=3 Gram tuned,0.979,0.9789882688157562,OK,e3_summary.json
+Table 6 lifted m=3 Gram fixed,0.199,0.19900289545191968,OK,e3_summary.json
+Table 6 lifted m=3 rho,1.0,1.0,OK,e3_summary.json
+Table 6 lifted m=3 time (s),0.0009,0.00086590830469504,OK,e3_summary.json
+Table 6 lifted m=6 C tuned,0.6573,0.6572683201689645,OK,e3_summary.json
+Table 6 lifted m=6 C fixed,0.5837,0.5836547397187926,OK,e3_summary.json
+Table 6 lifted m=6 Tuned-RBF,0.001,0.001019707963336347,OK,e3_summary.json
+Table 6 lifted m=6 Gram tuned,0.963,0.9634226634443696,OK,e3_summary.json
+Table 6 lifted m=6 Gram fixed,0.108,0.10786864415888427,OK,e3_summary.json
+Table 6 lifted m=6 rho,0.975,0.975,OK,e3_summary.json
+Table 6 lifted m=6 time (s),0.0013,0.0013454166939482093,OK,e3_summary.json
+Table 6 lifted m=9 C tuned,0.653,0.6530312094464321,OK,e3_summary.json
+Table 6 lifted m=9 C fixed,0.5721,0.5720877488268326,OK,e3_summary.json
+Table 6 lifted m=9 Tuned-RBF,-0.0032,-0.0032174027591962352,OK,e3_summary.json
+Table 6 lifted m=9 Gram tuned,0.916,0.9160196325034835,OK,e3_summary.json
+Table 6 lifted m=9 Gram fixed,0.049,0.04912743621431902,OK,e3_summary.json
+Table 6 lifted m=9 rho,0.95,0.95,OK,e3_summary.json
+Table 6 lifted m=9 time (s),0.0042,0.004221116646658629,OK,e3_summary.json
+Table 6 lifted m=12 C tuned,0.6538,0.6538094262442058,OK,e3_summary.json
+Table 6 lifted m=12 C fixed,0.5343,0.5343303744255331,OK,e3_summary.json
+Table 6 lifted m=12 Tuned-RBF,-0.0024,-0.0024391859614225054,OK,e3_summary.json
+Table 6 lifted m=12 Gram tuned,0.967,0.966746255741149,OK,e3_summary.json
+Table 6 lifted m=12 Gram fixed,0.02,0.01959468103000319,OK,e3_summary.json
+Table 6 lifted m=12 rho,0.925,0.925,OK,e3_summary.json
+Table 6 lifted m=12 time (s),0.0271,0.027141070843208583,OK,e3_summary.json
+Table 6 iqp m=3 C tuned,0.6577,0.6576757447575261,OK,e3_summary.json
+Table 6 iqp m=3 C fixed,0.6551,0.6550504317272263,OK,e3_summary.json
+Table 6 iqp m=3 Tuned-RBF,0.0014,0.0014271325518977651,OK,e3_summary.json
+Table 6 iqp m=3 Gram tuned,0.972,0.9716434149777904,OK,e3_summary.json
+Table 6 iqp m=3 Gram fixed,0.88,0.8797532519650945,OK,e3_summary.json
+Table 6 iqp m=3 rho,1.0,1.0,OK,e3_summary.json
+Table 6 iqp m=3 time (s),0.037,0.03665840415051207,OK,e3_summary.json
+Table 6 iqp m=6 C tuned,0.6573,0.6573474314900897,OK,e3_summary.json
+Table 6 iqp m=6 C fixed,0.6489,0.6489482989659766,OK,e3_summary.json
+Table 6 iqp m=6 Tuned-RBF,0.0011,0.0010988192844614453,OK,e3_summary.json
+Table 6 iqp m=6 Gram tuned,0.945,0.9446212405201269,OK,e3_summary.json
+Table 6 iqp m=6 Gram fixed,0.783,0.7827525453320066,OK,e3_summary.json
+Table 6 iqp m=6 rho,0.975,0.975,OK,e3_summary.json
+Table 6 iqp m=6 time (s),0.084,0.08436558960238472,OK,e3_summary.json
+Table 6 iqp m=9 C tuned,0.6573,0.6573393781351176,OK,e3_summary.json
+Table 6 iqp m=9 C fixed,0.6468,0.6468216543385529,OK,e3_summary.json
+Table 6 iqp m=9 Tuned-RBF,0.0011,0.0010907659294893167,OK,e3_summary.json
+Table 6 iqp m=9 Gram tuned,0.919,0.9189649065624516,OK,e3_summary.json
+Table 6 iqp m=9 Gram fixed,0.704,0.7041278158695777,OK,e3_summary.json
+Table 6 iqp m=9 rho,1.0,1.0,OK,e3_summary.json
+Table 6 iqp m=9 time (s),0.16,0.1598156104097143,OK,e3_summary.json
+Table 6 iqp m=12 C tuned,0.6567,0.6566806834427917,OK,e3_summary.json
+Table 6 iqp m=12 C fixed,0.6433,0.6432958054167983,OK,e3_summary.json
+Table 6 iqp m=12 Tuned-RBF,0.0004,0.0004320712371634894,OK,e3_summary.json
+Table 6 iqp m=12 Gram tuned,0.626,0.6258533125763014,OK,e3_summary.json
+Table 6 iqp m=12 Gram fixed,0.639,0.6391961821574433,OK,e3_summary.json
+Table 6 iqp m=12 rho,0.825,0.825,OK,e3_summary.json
+Table 6 iqp m=12 time (s),0.407,0.407082562497817,OK,e3_summary.json
+Table 6 reup m=3 C tuned,0.6568,0.6567901591602018,OK,e3_summary.json
+Table 6 reup m=3 C fixed,0.6527,0.65272081269598,OK,e3_summary.json
+Table 6 reup m=3 Tuned-RBF,0.0005,0.0005415469545735041,OK,e3_summary.json
+Table 6 reup m=3 Gram tuned,0.977,0.9767318007487937,OK,e3_summary.json
+Table 6 reup m=3 Gram fixed,0.806,0.805519777530303,OK,e3_summary.json
+Table 6 reup m=3 rho,1.0,1.0,OK,e3_summary.json
+Table 6 reup m=3 time (s),0.04,0.03948621166869998,CORRECT,e3_summary.json
+Table 6 reup m=6 C tuned,0.6567,0.6567192483580853,OK,e3_summary.json
+Table 6 reup m=6 C fixed,0.6486,0.6485987711887236,OK,e3_summary.json
+Table 6 reup m=6 Tuned-RBF,0.0005,0.00047063615245684475,OK,e3_summary.json
+Table 6 reup m=6 Gram tuned,0.979,0.9790711251422236,OK,e3_summary.json
+Table 6 reup m=6 Gram fixed,0.671,0.6706420156292123,OK,e3_summary.json
+Table 6 reup m=6 rho,0.985,0.985,OK,e3_summary.json
+Table 6 reup m=6 time (s),0.074,0.07419716750038788,OK,e3_summary.json
+Table 6 reup m=9 C tuned,0.6567,0.656749383673292,OK,e3_summary.json
+Table 6 reup m=9 C fixed,0.6432,0.6431735558465185,OK,e3_summary.json
+Table 6 reup m=9 Tuned-RBF,0.0005,0.0005007714676637698,OK,e3_summary.json
+Table 6 reup m=9 Gram tuned,0.911,0.9110260475603672,OK,e3_summary.json
+Table 6 reup m=9 Gram fixed,0.573,0.5726791125431662,OK,e3_summary.json
+Table 6 reup m=9 rho,0.93,0.9299999999999999,OK,e3_summary.json
+Table 6 reup m=9 time (s),0.124,0.12356880249921234,OK,e3_summary.json
+Table 6 reup m=12 C tuned,0.657,0.656979425171708,OK,e3_summary.json
+Table 6 reup m=12 C fixed,0.6381,0.638067398628252,OK,e3_summary.json
+Table 6 reup m=12 Tuned-RBF,0.0007,0.0007308129660798767,OK,e3_summary.json
+Table 6 reup m=12 Gram tuned,0.793,0.792559438470285,OK,e3_summary.json
+Table 6 reup m=12 Gram fixed,0.498,0.49815697109192936,OK,e3_summary.json
+Table 6 reup m=12 rho,0.885,0.8850000000000001,OK,e3_summary.json
+Table 6 reup m=12 time (s),0.307,0.30674559832550585,OK,e3_summary.json
+Table 6 caption CI lifted 3 lower,-0.01,-0.009988783343907612,OK,e3_summary.json
+Table 6 caption CI lifted 3 upper,0.0202,0.020160139841043326,OK,e3_summary.json
+Table 6 caption CI lifted 6 lower,-0.0152,-0.015233532661181451,OK,e3_summary.json
+Table 6 caption CI lifted 6 upper,0.0173,0.017272948587854144,OK,e3_summary.json
+Table 6 caption CI lifted 9 lower,-0.0188,-0.01876765421714936,OK,e3_summary.json
+Table 6 caption CI lifted 9 upper,0.0123,0.012332848698756888,OK,e3_summary.json
+Table 6 caption CI lifted 12 lower,-0.0164,-0.016383293033711097,OK,e3_summary.json
+Table 6 caption CI lifted 12 upper,0.0115,0.011504921110866085,OK,e3_summary.json
+"Table 6 caption: IQP 95% CI [-0.0063,+0.0072]","[-0.0063, +0.0072]","m=3 [-0.0114,0.0142]; m=6 [-0.0113,0.0135]; m=9 [-0.0082,0.0104]; m=12 [-0.0063,0.0072]","CORRECT: the quoted interval is the m=12 interval only; across m the IQP intervals lie within [-0.0114,+0.0142]",e3_summary.json
+"Table 6 caption: re-uploading 95% CI [-0.0037,+0.0052]","[-0.0037, +0.0052]","m=3 [-0.0068,0.0079]; m=6 [-0.0028,0.0037]; m=9 [-0.0026,0.0036]; m=12 [-0.0037,0.0052]","CORRECT: the quoted interval is the m=12 interval only; across m the re-uploading intervals lie within [-0.0068,+0.0079]",e3_summary.json
+Table 6 caption re-uploading seed SD min,0.0002,0.00021252917129797774,OK,e3_summary.json
+Table 6 caption re-uploading seed SD max,0.0008,0.000802144543544973,OK,e3_summary.json
+Table 7A gbsg2 QK_ZZ deletion AOPC mean,0.26,0.2604210298153857,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ deletion AOPC lo,0.252,0.2520627742581747,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ deletion AOPC hi,0.269,0.2689886158356171,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ stability mean,0.969,0.9687823834196893,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ stability lo,0.962,0.9623704663212437,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ stability hi,0.975,0.9750000000000002,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ top |phi| mean,0.398,0.3984068130022409,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ top |phi| lo,0.384,0.3838804194000858,OK,r4_summary.json
+Table 7A gbsg2 QK_ZZ top |phi| hi,0.413,0.41325190924703026,OK,r4_summary.json
+Table 7A gbsg2 QK_Z deletion AOPC mean,0.264,0.26436433574798884,OK,r4_summary.json
+Table 7A gbsg2 QK_Z deletion AOPC lo,0.252,0.2518180044321709,OK,r4_summary.json
+Table 7A gbsg2 QK_Z deletion AOPC hi,0.277,0.2771798833564478,OK,r4_summary.json
+Table 7A gbsg2 QK_Z stability mean,0.973,0.9729274611398966,OK,r4_summary.json
+Table 7A gbsg2 QK_Z stability lo,0.967,0.9665155440414509,OK,r4_summary.json
+Table 7A gbsg2 QK_Z stability hi,0.979,0.9790803108808291,OK,r4_summary.json
+Table 7A gbsg2 QK_Z top |phi| mean,0.337,0.33694093775850953,OK,r4_summary.json
+Table 7A gbsg2 QK_Z top |phi| lo,0.321,0.321422363359603,OK,r4_summary.json
+Table 7A gbsg2 QK_Z top |phi| hi,0.353,0.3525507609408609,OK,r4_summary.json
+Table 7A gbsg2 RBF deletion AOPC mean,0.28,0.27999906959610377,OK,r4_summary.json
+Table 7A gbsg2 RBF deletion AOPC lo,0.27,0.2700995116506459,OK,r4_summary.json
+Table 7A gbsg2 RBF deletion AOPC hi,0.29,0.2903835553362039,OK,r4_summary.json
+Table 7A gbsg2 RBF stability mean,0.982,0.9817357512953369,OK,r4_summary.json
+Table 7A gbsg2 RBF stability lo,0.974,0.9744802461139898,OK,r4_summary.json
+Table 7A gbsg2 RBF stability hi,0.988,0.9878886010362695,OK,r4_summary.json
+Table 7A gbsg2 RBF top |phi| mean,0.36,0.3603412759415342,OK,r4_summary.json
+Table 7A gbsg2 RBF top |phi| lo,0.348,0.347590164812045,OK,r4_summary.json
+Table 7A gbsg2 RBF top |phi| hi,0.373,0.3733299332837614,OK,r4_summary.json
+Table 7A gbsg2 Cox deletion AOPC mean,0.294,0.2942937660816008,OK,r4_summary.json
+Table 7A gbsg2 Cox deletion AOPC lo,0.28,0.27993647160121155,OK,r4_summary.json
+Table 7A gbsg2 Cox deletion AOPC hi,0.309,0.3090859300136202,OK,r4_summary.json
+Table 7A gbsg2 Cox stability mean,0.975,0.9753238341968913,OK,r4_summary.json
+Table 7A gbsg2 Cox stability lo,0.967,0.9672911269430052,OK,r4_summary.json
+Table 7A gbsg2 Cox stability hi,0.983,0.9825129533678758,OK,r4_summary.json
+Table 7A gbsg2 Cox top |phi| mean,0.393,0.39295590646384904,OK,r4_summary.json
+Table 7A gbsg2 Cox top |phi| lo,0.375,0.37522062406278034,OK,r4_summary.json
+Table 7A gbsg2 Cox top |phi| hi,0.41,0.4101745025949132,OK,r4_summary.json
+Table 7A gbsg2 XGBoost deletion AOPC mean,0.309,0.3093156737834144,OK,r4_summary.json
+Table 7A gbsg2 XGBoost deletion AOPC lo,0.296,0.29555230003423166,OK,r4_summary.json
+Table 7A gbsg2 XGBoost deletion AOPC hi,0.323,0.32298793314578655,OK,r4_summary.json
+Table 7A gbsg2 XGBoost stability mean,0.715,0.7148963730569949,OK,r4_summary.json
+Table 7A gbsg2 XGBoost stability lo,0.684,0.6836787564766842,OK,r4_summary.json
+Table 7A gbsg2 XGBoost stability hi,0.745,0.745336787564767,OK,r4_summary.json
+Table 7A gbsg2 XGBoost top |phi| mean,0.509,0.5092035131287699,OK,r4_summary.json
+Table 7A gbsg2 XGBoost top |phi| lo,0.487,0.48678865864525495,OK,r4_summary.json
+Table 7A gbsg2 XGBoost top |phi| hi,0.533,0.532829293728338,OK,r4_summary.json
+Table 7A metabric QK_ZZ deletion AOPC mean,0.217,0.21731152228359663,OK,r4_summary.json
+Table 7A metabric QK_ZZ deletion AOPC lo,0.203,0.2034774963687488,OK,r4_summary.json
+Table 7A metabric QK_ZZ deletion AOPC hi,0.231,0.23070853484246465,OK,r4_summary.json
+Table 7A metabric QK_ZZ stability mean,0.912,0.9121875000000003,OK,r4_summary.json
+Table 7A metabric QK_ZZ stability lo,0.899,0.8985000000000002,OK,r4_summary.json
+Table 7A metabric QK_ZZ stability hi,0.925,0.9253750000000003,OK,r4_summary.json
+Table 7A metabric QK_ZZ top |phi| mean,0.279,0.2790392869466673,OK,r4_summary.json
+Table 7A metabric QK_ZZ top |phi| lo,0.264,0.26381847368957567,OK,r4_summary.json
+Table 7A metabric QK_ZZ top |phi| hi,0.294,0.2942703864513078,OK,r4_summary.json
+Table 7A metabric QK_Z deletion AOPC mean,0.304,0.30405570149324485,OK,r4_summary.json
+Table 7A metabric QK_Z deletion AOPC lo,0.285,0.2846984579075936,OK,r4_summary.json
+Table 7A metabric QK_Z deletion AOPC hi,0.324,0.32379685126290414,OK,r4_summary.json
+Table 7A metabric QK_Z stability mean,0.953,0.9529375000000002,OK,r4_summary.json
+Table 7A metabric QK_Z stability lo,0.944,0.9438109375,OK,r4_summary.json
+Table 7A metabric QK_Z stability hi,0.961,0.9611265625000002,OK,r4_summary.json
+Table 7A metabric QK_Z top |phi| mean,0.242,0.24241293655188334,OK,r4_summary.json
+Table 7A metabric QK_Z top |phi| lo,0.228,0.22831568086950288,OK,r4_summary.json
+Table 7A metabric QK_Z top |phi| hi,0.257,0.25728798050612073,OK,r4_summary.json
+Table 7A metabric RBF deletion AOPC mean,0.374,0.37396333812698257,OK,r4_summary.json
+Table 7A metabric RBF deletion AOPC lo,0.355,0.3549658200473372,OK,r4_summary.json
+Table 7A metabric RBF deletion AOPC hi,0.394,0.3935907972452827,OK,r4_summary.json
+Table 7A metabric RBF stability mean,0.972,0.9715625000000001,OK,r4_summary.json
+Table 7A metabric RBF stability lo,0.965,0.9646875000000003,OK,r4_summary.json
+Table 7A metabric RBF stability hi,0.978,0.9779375000000001,OK,r4_summary.json
+Table 7A metabric RBF top |phi| mean,0.357,0.35688999745938993,OK,r4_summary.json
+Table 7A metabric RBF top |phi| lo,0.34,0.34014761758854317,OK,r4_summary.json
+Table 7A metabric RBF top |phi| hi,0.374,0.3744634784879561,OK,r4_summary.json
+Table 7A metabric Cox deletion AOPC mean,0.328,0.32843645105922886,OK,r4_summary.json
+Table 7A metabric Cox deletion AOPC lo,0.309,0.3091941646162114,OK,r4_summary.json
+Table 7A metabric Cox deletion AOPC hi,0.348,0.347579723504283,OK,r4_summary.json
+Table 7A metabric Cox stability mean,0.985,0.9853125000000003,OK,r4_summary.json
+Table 7A metabric Cox stability lo,0.98,0.9801250000000001,OK,r4_summary.json
+Table 7A metabric Cox stability hi,0.99,0.9900625000000002,OK,r4_summary.json
+Table 7A metabric Cox top |phi| mean,0.404,0.40411731944400714,OK,r4_summary.json
+Table 7A metabric Cox top |phi| lo,0.379,0.3792414759958988,OK,r4_summary.json
+Table 7A metabric Cox top |phi| hi,0.429,0.429143775274123,OK,r4_summary.json
+Table 7A metabric XGBoost deletion AOPC mean,0.339,0.33863941173555484,OK,r4_summary.json
+Table 7A metabric XGBoost deletion AOPC lo,0.323,0.3225095272892234,OK,r4_summary.json
+Table 7A metabric XGBoost deletion AOPC hi,0.355,0.35470085916494953,OK,r4_summary.json
+Table 7A metabric XGBoost stability mean,0.894,0.8936875000000002,OK,r4_summary.json
+Table 7A metabric XGBoost stability lo,0.878,0.8777484375000002,OK,r4_summary.json
+Table 7A metabric XGBoost stability hi,0.908,0.9081875000000003,OK,r4_summary.json
+Table 7A metabric XGBoost top |phi| mean,0.553,0.5527528532920405,OK,r4_summary.json
+Table 7A metabric XGBoost top |phi| lo,0.52,0.5201504312212346,OK,r4_summary.json
+Table 7A metabric XGBoost top |phi| hi,0.585,0.584783458731952,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-RBF mean,0.808,0.8082901554404145,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-RBF lo,0.767,0.7668393782383419,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-RBF hi,0.847,0.8471502590673575,OK,r4_summary.json
+Table 7B gbsg2 top1 RBF-Cox mean,0.744,0.7435233160621761,OK,r4_summary.json
+Table 7B gbsg2 top1 RBF-Cox lo,0.699,0.6994818652849741,OK,r4_summary.json
+Table 7B gbsg2 top1 RBF-Cox hi,0.788,0.7875647668393783,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-Cox mean,0.782,0.7823834196891192,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-Cox lo,0.741,0.7409326424870466,OK,r4_summary.json
+Table 7B gbsg2 top1 ZZ-Cox hi,0.821,0.8212435233160622,OK,r4_summary.json
+Table 7B gbsg2 contrast (ZZ-RBF)-(RBF-Cox) mean,0.065,0.06476683937823834,OK,r4_summary.json
+Table 7B gbsg2 contrast (ZZ-RBF)-(RBF-Cox) lo,0.021,0.02072538860103627,OK,r4_summary.json
+Table 7B gbsg2 contrast (ZZ-RBF)-(RBF-Cox) hi,0.109,0.10880829015544041,OK,r4_summary.json
+Table 7B metabric top1 ZZ-RBF mean,0.522,0.5225,OK,r4_summary.json
+Table 7B metabric top1 ZZ-RBF lo,0.472,0.4725,OK,r4_summary.json
+Table 7B metabric top1 ZZ-RBF hi,0.573,0.5725,OK,r4_summary.json
+Table 7B metabric top1 RBF-Cox mean,0.605,0.605,OK,r4_summary.json
+Table 7B metabric top1 RBF-Cox lo,0.555,0.555,OK,r4_summary.json
+Table 7B metabric top1 RBF-Cox hi,0.652,0.6525,OK,r4_summary.json
+Table 7B metabric top1 ZZ-Cox mean,0.515,0.515,OK,r4_summary.json
+Table 7B metabric top1 ZZ-Cox lo,0.465,0.465,OK,r4_summary.json
+Table 7B metabric top1 ZZ-Cox hi,0.562,0.5625,OK,r4_summary.json
+Table 7B metabric contrast (ZZ-RBF)-(RBF-Cox) mean,-0.083,-0.0825,OK,r4_summary.json
+Table 7B metabric contrast (ZZ-RBF)-(RBF-Cox) lo,-0.142,-0.1425,OK,r4_summary.json
+Table 7B metabric contrast (ZZ-RBF)-(RBF-Cox) hi,-0.022,-0.0225,OK,r4_summary.json
+Table 7B gbsg2 stability QK-ZZ - RBF mean,-0.013,-0.01295336787564765,OK,r4_summary.json
+Table 7B gbsg2 stability QK-ZZ - RBF lo,-0.022,-0.021502590673575114,OK,r4_summary.json
+Table 7B gbsg2 stability QK-ZZ - RBF hi,-0.004,-0.0042746113989637164,OK,r4_summary.json
+Table 7B gbsg2 normalised deletion AOPC QK-ZZ - RBF mean,-0.02,-0.019578039780718128,OK,r4_summary.json
+Table 7B gbsg2 normalised deletion AOPC QK-ZZ - RBF lo,-0.028,-0.028398038530862677,OK,r4_summary.json
+Table 7B gbsg2 normalised deletion AOPC QK-ZZ - RBF hi,-0.011,-0.010578747227111721,OK,r4_summary.json
+Table 7B metabric stability QK-ZZ - RBF mean,-0.059,-0.05937499999999998,OK,r4_summary.json
+Table 7B metabric stability QK-ZZ - RBF lo,-0.075,-0.07487499999999998,OK,r4_summary.json
+Table 7B metabric stability QK-ZZ - RBF hi,-0.045,-0.044935937499999995,OK,r4_summary.json
+Table 7B metabric normalised deletion AOPC QK-ZZ - RBF mean,-0.157,-0.15665181584338594,OK,r4_summary.json
+Table 7B metabric normalised deletion AOPC QK-ZZ - RBF lo,-0.175,-0.17486725754680843,OK,r4_summary.json
+Table 7B metabric normalised deletion AOPC QK-ZZ - RBF hi,-0.14,-0.13963774178326865,OK,r4_summary.json
+Table 8A metabric dC,-0.0052,-0.005195931964803888,OK,e5_summary.json
+Table 8A metabric SE,0.0053,0.005272217183301095,OK,e5_summary.json
+Table 8A metabric CI lo,-0.0158,-0.015790849061133035,OK,e5_summary.json
+Table 8A metabric CI hi,0.0054,0.005398985131525259,OK,e5_summary.json
+Table 8A metabric delta*,0.014,0.014035072389537249,OK,e5_summary.json
+Table 8A metabric TOST p,0.0036,0.0035694996373208943,OK,e5_summary.json
+Table 8A rotterdam dC,0.0007,0.0006821298549893174,OK,e5_summary.json
+Table 8A rotterdam SE,0.0015,0.0015214095838429686,OK,e5_summary.json
+Table 8A rotterdam CI lo,-0.0024,-0.0023752571702326136,OK,e5_summary.json
+Table 8A rotterdam CI hi,0.0037,0.003739516880211248,OK,e5_summary.json
+Table 8A rotterdam delta*,0.0032,0.0032328504508170814,OK,e5_summary.json
+Table 8A rotterdam TOST p,0.0,0.0,OK,e5_summary.json
+Table 8A gbsg2 dC,0.0026,0.0025985752893014323,OK,e5_summary.json
+Table 8A gbsg2 SE,0.0056,0.005645475808353019,OK,e5_summary.json
+Table 8A gbsg2 CI lo,-0.0087,-0.00874643309697697,OK,e5_summary.json
+Table 8A gbsg2 CI hi,0.0139,0.013943583675579834,OK,e5_summary.json
+Table 8A gbsg2 delta*,0.0121,0.012063502795042537,OK,e5_summary.json
+Table 8A gbsg2 TOST p,0.0017,0.0016835010341381684,OK,e5_summary.json
+Table 8A wpbc dC,-0.0328,-0.032761210129471585,OK,e5_summary.json
+Table 8A wpbc SE,0.0693,0.06928115404706223,OK,e5_summary.json
+Table 8A wpbc CI lo,-0.1702,-0.17023005041512237,OK,e5_summary.json
+Table 8A wpbc CI hi,0.1047,0.1047076301561792,OK,e5_summary.json
+Table 8A wpbc delta*,0.1478,0.14779502558786445,OK,e5_summary.json
+Table 8A wpbc TOST p,0.573,0.5728811930056074,OK,e5_summary.json
+Table 8B Z-ZZfull wpbc dC,-0.0072,-0.007151360498916032,OK,e5_summary.json
+Table 8B Z-ZZfull wpbc CI lo,-0.148,-0.14796900903779228,OK,e5_summary.json
+Table 8B Z-ZZfull wpbc CI hi,0.1337,0.1336662880399602,OK,e5_summary.json
+Table 8B Z-ZZfull wpbc delta*,0.125,0.12498745602169734,OK,e5_summary.json
+Table 8B Z-ZZfull wpbc TOST p,0.428,0.4283507547482712,OK,e5_summary.json
+Table 8B Z-ZZfull gbsg2 dC,0.0002,0.00020370018645344824,OK,e5_summary.json
+Table 8B Z-ZZfull gbsg2 CI lo,-0.0147,-0.014680323915538168,OK,e5_summary.json
+Table 8B Z-ZZfull gbsg2 CI hi,0.0151,0.015087724288445063,OK,e5_summary.json
+Table 8B Z-ZZfull gbsg2 delta*,0.0126,0.012621162062413047,OK,e5_summary.json
+Table 8B Z-ZZfull gbsg2 TOST p,0.0051,0.00509358773526547,OK,e5_summary.json
+Table 8B Z-ZZfull metabric dC,0.0075,0.0074630430740400076,OK,e5_summary.json
+Table 8B Z-ZZfull metabric CI lo,-0.0081,-0.008139979974751153,OK,e5_summary.json
+Table 8B Z-ZZfull metabric CI hi,0.0231,0.02306606612283117,OK,e5_summary.json
+Table 8B Z-ZZfull metabric delta*,0.0205,0.020480352272844497,OK,e5_summary.json
+Table 8B Z-ZZfull metabric TOST p,0.056,0.05640046630394979,CORRECT,e5_summary.json
+Table 8B Z-ZZfull rotterdam dC,-0.0002,-0.00019760083440799602,OK,e5_summary.json
+Table 8B Z-ZZfull rotterdam CI lo,-0.0043,-0.004322557804928984,OK,e5_summary.json
+Table 8B Z-ZZfull rotterdam CI hi,0.0039,0.003927356136112992,OK,e5_summary.json
+Table 8B Z-ZZfull rotterdam delta*,0.0036,0.003638974993064745,OK,e5_summary.json
+Table 8B Z-ZZfull rotterdam TOST p,0.0,3.270717030545711e-13,OK,e5_summary.json
+Table 8A pooled dC,0.0004,0.00036525365186990035,OK,e5_pool_trunc.json
+Table 8A pooled CI lo,-0.0041,-0.004137277116972279,OK,e5_pool_trunc.json
+Table 8A pooled CI hi,0.0049,0.00486778442071208,OK,e5_pool_trunc.json
+Table 8A pooled delta*,0.0037,0.0036947964811930517,OK,e5_pool_trunc.json
+Table 8A pooled TOST p,0.0004,0.0004049422536100966,OK,e5_pool_trunc.json
+Table 8A Q,1.54,1.541121518805049,OK,e5_pool_trunc.json
+Table 8A I2,0.0,0.0,OK,e5_pool_trunc.json
+Table 8A tau2,0.0,0.0,OK,e5_pool_trunc.json
+Table 8 caption p(Q),0.67,0.6728125372775384,OK,e5_meta.json
+Table 8 caption prediction interval lo,-0.0057,-0.005722147185396607,OK,e5_meta.json
+Table 8 caption prediction interval hi,0.0065,0.006452654489136408,OK,e5_meta.json
+Table 8 caption weight rotterdam %,87,86.48,"CORRECT: 86.5% (rounds to 86%; the three rounded weights then sum to 99, so state 86.5% or 86%)",e5_meta.json weights_pct
+Table 8 caption weight metabric %,7,7.2,OK,e5_meta.json weights_pct
+Table 8 caption weight gbsg2 %,6,6.28,OK,e5_meta.json weights_pct
+Table 8 caption weight wpbc <0.1%,0.1,0.04170239352963472,OK,e5_meta.json
+Sec 4.3 'without Rotterdam delta* 0.013',0.013,0.012895048511039479,OK,e5_pool_trunc.json
+Sec 4.3 seven-value grid pooled,-0.0033,-0.003342283262762955,OK,e5_pool_trunc.json
+Sec 4.3 seven-value grid pooled CI lo,-0.014,-0.014217700647528196,OK,e5_pool_trunc.json
+Sec 4.3 seven-value grid pooled CI hi,0.008,0.007533134122002285,OK,e5_pool_trunc.json
+Sec 4.3 QK-ZZ C on composite wpbc,0.581,0.5805032634913615,OK,e5_summary.json
+Sec 4.3 QK-ZZ C on composite gbsg2,0.659,0.6588473955702474,OK,e5_summary.json
+Sec 4.3 QK-ZZ C on composite metabric,0.597,0.5973722371175159,OK,e5_summary.json
+Sec 4.3 QK-ZZ C on composite rotterdam,0.674,0.6738863613464501,OK,e5_summary.json
+Sec 4.3 RBF C on composite wpbc,0.613,0.613264473620833,OK,e5_summary.json
+Sec 4.3 RBF C on composite gbsg2,0.656,0.656248820280946,OK,e5_summary.json
+Sec 4.3 RBF C on composite metabric,0.603,0.6025681690823198,OK,e5_summary.json
+Sec 4.3 RBF C on composite rotterdam,0.673,0.6732042314914608,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox gbsg2 dC,-0.003,-0.002822920885279658,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox gbsg2 lo,-0.017,-0.01674270670621065,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox gbsg2 hi,0.011,0.011096864935651334,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox rotterdam dC,-0.0005,-0.0004614812049843975,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox rotterdam lo,-0.003,-0.0032004008091327087,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox rotterdam hi,0.002,0.0022774383991639134,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox metabric dC,-0.002,-0.0020849807429804534,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox metabric lo,-0.028,-0.02823134012127442,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox metabric hi,0.024,0.02406137863531352,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox wpbc dC,-0.093,-0.09246420343862347,CORRECT,e5_summary.json
+Sec 4.3 QK-ZZ - Cox wpbc lo,-0.229,-0.22905377221633108,OK,e5_summary.json
+Sec 4.3 QK-ZZ - Cox wpbc hi,0.044,0.04412536533908415,OK,e5_summary.json
+Sec 4.3 Z - ZZ-full wpbc,-0.007,-0.007151360498916032,OK,e5_summary.json
+Sec 4.3 Z - ZZ-full gbsg2,0.0,0.00020370018645344824,OK,e5_summary.json
+Sec 4.3 Z - ZZ-full metabric,0.008,0.0074630430740400076,CORRECT,e5_summary.json
+Sec 4.3 Z - ZZ-full rotterdam,-0.0,-0.00019760083440799602,OK,e5_summary.json
+Table 9 wpbc RBF C,0.6543,0.6543242264040096,OK,e12_summary.json
+Table 9 wpbc RBF edge lo,0.22,0.22,OK,e12_summary.json
+Table 9 wpbc RBF edge hi,0.01,0.01,OK,e12_summary.json
+Table 9 wpbc RBF Gram,0.999,0.9992454414559415,OK,e12_summary.json
+Table 9 wpbc ZZfull2 C,0.6387,0.638661948609634,OK,e12_summary.json
+Table 9 wpbc ZZfull2 edge lo,0.12,0.12,OK,e12_summary.json
+Table 9 wpbc ZZfull2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 wpbc ZZfull2 Gram,0.998,0.9976066516078228,OK,e12_summary.json
+Table 9 wpbc ZZfull2 dC,-0.016,-0.015662277794375505,OK,e12_summary.json
+Table 9 wpbc ZZfull2 CI lo,-0.095,-0.09508004794941075,OK,e12_summary.json
+Table 9 wpbc ZZfull2 CI hi,0.064,0.06375549236065972,OK,e12_summary.json
+Table 9 wpbc ZZlin1 C,0.6135,0.6135358775122723,OK,e12_summary.json
+Table 9 wpbc ZZlin1 edge lo,0.04,0.04,OK,e12_summary.json
+Table 9 wpbc ZZlin1 edge hi,0.34,0.34,OK,e12_summary.json
+Table 9 wpbc ZZlin1 Gram,0.999,0.9988130527415466,OK,e12_summary.json
+Table 9 wpbc ZZlin1 dC,-0.041,-0.04078834889173713,OK,e12_summary.json
+Table 9 wpbc ZZlin1 CI lo,-0.151,-0.15079008547660708,OK,e12_summary.json
+Table 9 wpbc ZZlin1 CI hi,0.069,0.06921338769313282,OK,e12_summary.json
+Table 9 wpbc Z2 C,0.6491,0.6491059091461568,OK,e12_summary.json
+Table 9 wpbc Z2 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 wpbc Z2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 wpbc Z2 Gram,0.998,0.9984924823499939,OK,e12_summary.json
+Table 9 wpbc Z2 dC,-0.005,-0.005218317257852671,OK,e12_summary.json
+Table 9 wpbc Z2 CI lo,-0.062,-0.062156420062402296,OK,e12_summary.json
+Table 9 wpbc Z2 CI hi,0.052,0.051719785546696956,OK,e12_summary.json
+Table 9 gbsg2 RBF C,0.6521,0.6521178815963199,OK,e12_summary.json
+Table 9 gbsg2 RBF edge lo,0.16,0.16,OK,e12_summary.json
+Table 9 gbsg2 RBF edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 RBF Gram,0.994,0.9938286847240688,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 C,0.6565,0.6564631456804855,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 edge lo,0.12,0.12,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 Gram,0.948,0.9483763824447696,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 dC,0.004,0.004345264084165506,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 CI lo,-0.005,-0.00502450799240141,OK,e12_summary.json
+Table 9 gbsg2 ZZfull2 CI hi,0.014,0.013715036160732422,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 C,0.6481,0.6481169548332373,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 Gram,0.995,0.9951999437717284,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 dC,-0.004,-0.004000926763082776,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 CI lo,-0.03,-0.02960889086764558,OK,e12_summary.json
+Table 9 gbsg2 ZZlin1 CI hi,0.022,0.021607037341480027,OK,e12_summary.json
+Table 9 gbsg2 Z2 C,0.653,0.6529729401012448,OK,e12_summary.json
+Table 9 gbsg2 Z2 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 Z2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 gbsg2 Z2 Gram,0.697,0.69743763983938,OK,e12_summary.json
+Table 9 gbsg2 Z2 dC,0.001,0.0008550585049250481,OK,e12_summary.json
+Table 9 gbsg2 Z2 CI lo,-0.025,-0.02518955705437833,OK,e12_summary.json
+Table 9 gbsg2 Z2 CI hi,0.027,0.026899674064228427,OK,e12_summary.json
+Table 9 metabric RBF C,0.6291,0.6291443206218249,OK,e12_summary.json
+Table 9 metabric RBF edge lo,0.06,0.06,OK,e12_summary.json
+Table 9 metabric RBF edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 metabric RBF Gram,0.929,0.9285991332561773,OK,e12_summary.json
+Table 9 metabric ZZfull2 C,0.6312,0.631207861927659,OK,e12_summary.json
+Table 9 metabric ZZfull2 edge lo,0.2,0.2,OK,e12_summary.json
+Table 9 metabric ZZfull2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 metabric ZZfull2 Gram,0.996,0.9962692551890278,OK,e12_summary.json
+Table 9 metabric ZZfull2 dC,0.002,0.0020635413058339713,OK,e12_summary.json
+Table 9 metabric ZZfull2 CI lo,-0.005,-0.004745361321192845,OK,e12_summary.json
+Table 9 metabric ZZfull2 CI hi,0.009,0.008872443932860788,OK,e12_summary.json
+Table 9 metabric ZZlin1 C,0.6279,0.6279431528897615,OK,e12_summary.json
+Table 9 metabric ZZlin1 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 metabric ZZlin1 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 metabric ZZlin1 Gram,0.994,0.9940240632612184,OK,e12_summary.json
+Table 9 metabric ZZlin1 dC,-0.001,-0.0012011677320634552,OK,e12_summary.json
+Table 9 metabric ZZlin1 CI lo,-0.01,-0.010425491194973964,OK,e12_summary.json
+Table 9 metabric ZZlin1 CI hi,0.008,0.008023155730847055,OK,e12_summary.json
+Table 9 metabric Z2 C,0.6343,0.6343264933660093,OK,e12_summary.json
+Table 9 metabric Z2 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 metabric Z2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 metabric Z2 Gram,0.623,0.6225114634728399,OK,e12_summary.json
+Table 9 metabric Z2 dC,0.005,0.005182172744184299,OK,e12_summary.json
+Table 9 metabric Z2 CI lo,-0.007,-0.0072097048827640875,OK,e12_summary.json
+Table 9 metabric Z2 CI hi,0.018,0.017574050371132684,OK,e12_summary.json
+Table 9 rotterdam RBF C,0.673,0.6729513354466639,OK,e12_summary.json
+Table 9 rotterdam RBF edge lo,0.1,0.1,OK,e12_summary.json
+Table 9 rotterdam RBF edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam RBF Gram,0.993,0.9930687388595818,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 C,0.6764,0.676387626912905,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 edge lo,0.12,0.12,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 Gram,0.941,0.940626707763427,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 dC,0.003,0.003436291466241135,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 CI lo,-0.0005,-0.0004532238162659407,OK,e12_summary.json
+Table 9 rotterdam ZZfull2 CI hi,0.007,0.00732580674874821,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 C,0.6712,0.6712015200266223,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 Gram,0.964,0.9638380937052597,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 dC,-0.002,-0.0017498154200415294,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 CI lo,-0.006,-0.006495313032822553,OK,e12_summary.json
+Table 9 rotterdam ZZlin1 CI hi,0.003,0.002995682192739494,OK,e12_summary.json
+Table 9 rotterdam Z2 C,0.6751,0.6750544086090603,OK,e12_summary.json
+Table 9 rotterdam Z2 edge lo,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam Z2 edge hi,0.0,0.0,OK,e12_summary.json
+Table 9 rotterdam Z2 Gram,0.637,0.6365741435397937,OK,e12_summary.json
+Table 9 rotterdam Z2 dC,0.002,0.002103073162396518,OK,e12_summary.json
+Table 9 rotterdam Z2 CI lo,-0.006,-0.006329902368098526,OK,e12_summary.json
+Table 9 rotterdam Z2 CI hi,0.011,0.010536048692891563,OK,e12_summary.json
+Table 9 caption original-grid ZZ-full - RBF wpbc,-0.0995,-0.09946976289374958,OK,e12_summary.json
+Table 9 caption original-grid ZZ-full - RBF gbsg2,-0.0968,-0.09675116798983444,OK,e12_summary.json
+Table 9 caption original-grid ZZ-full - RBF metabric,-0.014,-0.013968193050971417,OK,e12_summary.json
+Table 9 caption original-grid ZZ-full - RBF rotterdam,-0.0159,-0.015869842119151708,OK,e12_summary.json
+Table 9 caption WPBC in-fold selection dC,-0.019,-0.018876820163463936,OK,b1_wpbc_infold.json
+... CI lo,-0.091,-0.09118822472662547,OK,b1_wpbc_infold.json
+... CI hi,0.053,0.05343458439969759,OK,b1_wpbc_infold.json
+Sec 3.3 WPBC full-data selection dC,-0.016,-0.015662277794375505,OK,e12_summary.json
+Sec 4.4 2x2 wpbc topology@1rep,0.039,0.03869130003860814,OK,e12_summary.json
+Sec 4.4 2x2 rotterdam topology@2rep,0.006,0.005765762857100711,OK,e12_summary.json
+Sec 4.4 Rotterdam topology@2rep CI '0.000 to 0.012',"[0.000, 0.012]","[0.00003, 0.01150]",OK (lower limit +0.00003: the interval excludes zero by a margin of 3.0e-05),e12_summary.json
+Sec 4.4 ZZ-full 1 rep Rotterdam lower-edge fraction 44%,44,44.0,OK,e12_summary.json
+Sec 4.5 IPCW gbsg2 dC,0.007,0.0073766693294347796,OK,e4_summary.json
+Sec 4.5 IPCW gbsg2 lo,-0.003,-0.0032780514344020314,OK,e4_summary.json
+Sec 4.5 IPCW gbsg2 hi,0.018,0.01803139009327159,OK,e4_summary.json
+Sec 4.5 IPCW gbsg2 TOST p,0.011,0.011095247769409388,OK,e4_summary.json
+Sec 4.5 IPCW gbsg2 outer folds,25 (50 WPBC),25,OK,e4_summary.json
+Sec 4.5 IPCW metabric dC,0.001,0.0011206845502346053,OK,e4_summary.json
+Sec 4.5 IPCW metabric lo,-0.021,-0.020813783340690162,OK,e4_summary.json
+Sec 4.5 IPCW metabric hi,0.023,0.023055152441159372,OK,e4_summary.json
+Sec 4.5 IPCW metabric TOST p,0.044,0.044171371344069746,OK,e4_summary.json
+Sec 4.5 IPCW metabric outer folds,25 (50 WPBC),25,OK,e4_summary.json
+Sec 4.5 IPCW rotterdam dC,0.0,3.3589998150609366e-05,OK,e4_summary.json
+Sec 4.5 IPCW rotterdam lo,-0.003,-0.0029611087049523257,OK,e4_summary.json
+Sec 4.5 IPCW rotterdam hi,0.003,0.003028288701253545,OK,e4_summary.json
+Sec 4.5 IPCW rotterdam TOST p,0.0,3.495184834504879e-13,OK,e4_summary.json
+Sec 4.5 IPCW rotterdam outer folds,25 (50 WPBC),25,OK,e4_summary.json
+Sec 4.5 IPCW wpbc dC,0.031,0.03089213475823333,OK,e4_summary.json
+Sec 4.5 IPCW wpbc lo,-0.09,-0.08949610981790238,CORRECT,e4_summary.json
+Sec 4.5 IPCW wpbc hi,0.151,0.15128037933436903,OK,e4_summary.json
+Sec 4.5 IPCW wpbc outer folds,25 (50 WPBC),50,OK,e4_summary.json
+Sec 4.5 IPCW old-grid GBSG2,-0.047,-0.04713759613850812,OK,e4_summary.json
+Sec 4.5 IPCW old-grid Rotterdam,-0.015,-0.014573389578989442,OK,e4_summary.json
+Sec 4.5 IPCW METABRIC absolute C,0.572,0.5724436686631411,OK,e4_summary.json
+Sec 4.5 SVM gbsg2 dC,-0.0,-0.00011915692510253262,OK,e4b_summary.json
+Sec 4.5 SVM gbsg2 lo,-0.009,-0.008601477419341514,OK,e4b_summary.json
+Sec 4.5 SVM gbsg2 hi,0.008,0.008363163569136448,OK,e4b_summary.json
+Sec 4.5 SVM gbsg2 TOST p,0.0,3.140172079563186e-05,OK,e4b_summary.json
+Sec 4.5 SVM gbsg2 repetitions,5,5.0,OK,e4b_summary.json
+Sec 4.5 SVM metabric dC,-0.002,-0.0021557887185166182,OK,e4b_summary.json
+Sec 4.5 SVM metabric lo,-0.014,-0.014157862105521163,OK,e4b_summary.json
+Sec 4.5 SVM metabric hi,0.01,0.009846284668487927,OK,e4b_summary.json
+Sec 4.5 SVM metabric TOST p,0.003,0.0026351843551686294,OK,e4b_summary.json
+Sec 4.5 SVM metabric repetitions,5,5.0,OK,e4b_summary.json
+Sec 4.5 SVM rotterdam dC,0.001,0.0007974260101157515,OK,e4b_summary.json
+Sec 4.5 SVM rotterdam lo,-0.002,-0.0018268067923097363,OK,e4b_summary.json
+Sec 4.5 SVM rotterdam hi,0.003,0.0034216588125412393,OK,e4b_summary.json
+Sec 4.5 SVM rotterdam TOST p,0.0,4.6805836718087754e-14,OK,e4b_summary.json
+Sec 4.5 SVM rotterdam repetitions,5,5.0,OK,e4b_summary.json
+Sec 4.5 SVM wpbc dC,0.028,0.02812506167297673,OK,e4b_summary.json
+Sec 4.5 SVM wpbc lo,-0.064,-0.06429850911476806,OK,e4b_summary.json
+Sec 4.5 SVM wpbc hi,0.121,0.1205486324607215,OK,e4b_summary.json
+Sec 4.5 SVM wpbc repetitions,2,2.0,OK,e4b_summary.json
+Table 11 entry-level slope Z,1.0,1.0001827790644584,OK,r3_hardware.json step1
+Table 11 share explained % Z,0.0,-0.06492293106838964,OK,r3_hardware.json step2
+Table 11 hw-slope z Z,-2.8,-2.8152616029132487,OK,r3_hardware.json step3
+Table 11 |z|>2 count Z,2,2.0,OK,r3_hardware.json step3
+Table 11 max |z| Z,4.16,4.1638269764175515,OK,r3_hardware.json step3
+Table 11 entry-level slope ZZ-lin,0.928,0.9276079770739092,OK,r3_hardware.json step1
+Table 11 share explained % ZZ-lin,46,46.07614108266509,OK,r3_hardware.json step2
+Table 11 hw-slope z ZZ-lin,-4.0,-4.039742612233327,OK,r3_hardware.json step3
+Table 11 |z|>2 count ZZ-lin,3,3.0,OK,r3_hardware.json step3
+Table 11 max |z| ZZ-lin,4.19,4.189748713179316,OK,r3_hardware.json step3
+Table 11 entry-level slope ZZ-full,0.807,0.8067667214800213,OK,r3_hardware.json step1
+Table 11 share explained % ZZ-full,79,79.40496006659988,OK,r3_hardware.json step2
+Table 11 hw-slope z ZZ-full,-2.6,-2.649154961195378,OK,r3_hardware.json step3
+Table 11 |z|>2 count ZZ-full,3,3.0,OK,r3_hardware.json step3
+Table 11 max |z| ZZ-full,2.57,2.5745820864638223,OK,r3_hardware.json step3
+Table 11 stratification effect Z,0.014,0.014110381346784884,OK,r3_hardware.json step4 (mean_rho_strat16 - mean_rho_random16)
+Table 11 stratification effect ZZ-lin,-0.012,-0.012053728809947373,OK,r3_hardware.json step4 (mean_rho_strat16 - mean_rho_random16)
+Table 11 stratification effect ZZ-full,-0.001,-0.0015074433753790029,CORRECT,r3_hardware.json step4 (mean_rho_strat16 - mean_rho_random16)
+Table 11 attribution-slope vs a: Z a,0.997,0.996641030977886,OK,r3_hardware.json
+Table 11 a ZZ-lin,0.925,0.924540652091017,OK,r3_hardware.json
+Table 11 a ZZ-full,0.815,0.8150874870885165,OK,r3_hardware.json
+Sec 3.x text line "0.0021 ... 0.081 s per background point" (unit of Z recursion),per background point,"per PATIENT with |B|=50: r1_timing.json 'seconds_per_bg_form' = z_recursion_perbg(x, Xtr, bg[50 centres], al) for one patient; per single background point the time is 0.042 / 0.29 / 0.56 / 0.96 / 1.57 ms at d=3/7/9/11/13 (P1D_zrec_timing.json)",CORRECT: the Table 4 column (per patient) is right; the sentence in Sec. 3 and the Fig. 2b caption must say 'per patient (|B|=50)' not 'per background point',P1D_zrec_timing.json

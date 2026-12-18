@@ -1,0 +1,51 @@
+{
+ "gbsg2": {
+  "n_total": 686,
+  "ext_n": 386,
+  "frac_entries_out": 0.08549222797927461,
+  "frac_patients_any_out": 0.25647668393782386,
+  "max_abs": 3.1415926535897936,
+  "comp_shape": [
+   686,
+   3
+  ],
+  "rowidx_vs_T_spearman": -0.08106013040595406,
+  "rowidx_vs_E_spearman": -0.09489572076822732,
+  "train_rows_0_299_event_rate": 0.47,
+  "ext_event_rate": 0.40932642487046633,
+  "overall_event_rate": 0.4358600583090379,
+  "train_med_t": 38.521560574948666,
+  "ext_med_t": 30.899383983572896,
+  "gbsg2_cols": [
+   "age",
+   "estrec",
+   "horTh",
+   "menostat",
+   "pnodes",
+   "progrec",
+   "tgrade",
+   "tsize"
+  ],
+  "rowidx_vs_age_spearman": -0.09174024453580708,
+  "rowidx_vs_tsize_spearman": 0.0351883526351612,
+  "rowidx_vs_pnodes_spearman": -0.03729999892578878
+ },
+ "metabric": {
+  "n_total": 1903,
+  "ext_n": 400,
+  "frac_entries_out": 0.0025,
+  "frac_patients_any_out": 0.0075,
+  "max_abs": 3.3138036045107473,
+  "comp_shape": [
+   1903,
+   3
+  ],
+  "rowidx_vs_T_spearman": 0.012960634298178113,
+  "rowidx_vs_E_spearman": -0.011297639166041804,
+  "train_rows_0_299_event_rate": 0.56,
+  "ext_event_rate": 0.615,
+  "overall_event_rate": 0.5796111403047819,
+  "train_med_t": 118.83333206176758,
+  "ext_med_t": 114.41666412353516
+ }
+}

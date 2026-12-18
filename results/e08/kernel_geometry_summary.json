@@ -1,0 +1,46 @@
+{
+  "wpbc": {
+    "n_samples": 194,
+    "cka_quantum_vs_rbf": 0.2654389792386967,
+    "geometric_difference_g_C_parallel_Q": 4.213058926327375,
+    "g_C_parallel_Q_over_sqrt_n": 0.3024800028894027,
+    "geometric_difference_g_Q_parallel_C": 5.251611041818441,
+    "kta_quantum": 0.20616573885639933,
+    "kta_rbf": 0.28124031289431817,
+    "top5_eigenvalues_energy_pct_quantum": 42.47660549295681,
+    "top5_eigenvalues_energy_pct_rbf": 84.52700260472646
+  },
+  "gbsg2": {
+    "n_samples": 400,
+    "cka_quantum_vs_rbf": 0.42961008527662226,
+    "geometric_difference_g_C_parallel_Q": 2.7851162571348342,
+    "g_C_parallel_Q_over_sqrt_n": 0.1392558128567417,
+    "geometric_difference_g_Q_parallel_C": 5.23858095552468,
+    "kta_quantum": 0.013953535960134024,
+    "kta_rbf": 0.020178260061211456,
+    "top5_eigenvalues_energy_pct_quantum": 52.03093401079556,
+    "top5_eigenvalues_energy_pct_rbf": 86.73426967888015
+  },
+  "metabric": {
+    "n_samples": 400,
+    "cka_quantum_vs_rbf": 0.3362838203626555,
+    "geometric_difference_g_C_parallel_Q": 4.146490128432556,
+    "g_C_parallel_Q_over_sqrt_n": 0.2073245064216278,
+    "geometric_difference_g_Q_parallel_C": 5.108760174270357,
+    "kta_quantum": 0.041782206611197525,
+    "kta_rbf": 0.04748045741917693,
+    "top5_eigenvalues_energy_pct_quantum": 46.17351661897349,
+    "top5_eigenvalues_energy_pct_rbf": 86.59110071752801
+  },
+  "rotterdam": {
+    "n_samples": 400,
+    "cka_quantum_vs_rbf": 0.5593178123510777,
+    "geometric_difference_g_C_parallel_Q": 0.42841099195612814,
+    "g_C_parallel_Q_over_sqrt_n": 0.021420549597806406,
+    "geometric_difference_g_Q_parallel_C": 2.701438584255759,
+    "kta_quantum": 0.6692073266283511,
+    "kta_rbf": 0.6202716373416198,
+    "top5_eigenvalues_energy_pct_quantum": 75.36065253238084,
+    "top5_eigenvalues_energy_pct_rbf": 85.77183470331144
+  }
+}

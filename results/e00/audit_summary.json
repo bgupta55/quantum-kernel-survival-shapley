@@ -1,0 +1,32 @@
+{
+  "metabric": {
+    "raw_n": 1904,
+    "dropped_count": 1,
+    "dropped_reason": "Zero or negative follow-up time (T <= 0)",
+    "analyzed_n": 1903,
+    "events": 1103,
+    "event_rate_pct": 57.96,
+    "median_followup_months": 196.63
+  },
+  "wpbc": {
+    "raw_n": 198,
+    "dropped_count": 4,
+    "dropped_reason": "Missing lymph node count ('?') in original UCI repository",
+    "analyzed_n": 194,
+    "events": 46,
+    "event_rate_pct": 23.71,
+    "median_followup_months": 58.0
+  },
+  "gbsg2": {
+    "analyzed_n": 686,
+    "events": 299,
+    "event_rate_pct": 43.59,
+    "median_followup_months": 54.05
+  },
+  "rotterdam": {
+    "analyzed_n": 2982,
+    "events": 1518,
+    "event_rate_pct": 50.91,
+    "median_followup_months": 106.61
+  }
+}
