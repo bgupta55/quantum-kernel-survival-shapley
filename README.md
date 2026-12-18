@@ -35,12 +35,12 @@ This repository provides all software, datasets, execution scripts, raw and aggr
 Survival analysis in high-risk oncology demands both competitive discriminative performance and rigorous, local feature attributions. While quantum kernel methods embed patient covariates into high-dimensional Hilbert spaces via parameterized quantum circuits, evaluating non-linear kernel explanations has traditionally relied on sampling approximations (such as KernelSHAP) prone to stochastic variance and high computational overhead.
 
 This framework introduces:
-1. **Clinically Grounded Encoding:** Dimensionality reduction into a Tumor-Aggressiveness Composite (TAC) alongside matched clinical feature sets.
+1. **Clinically Grounded Encoding:** Dimensionality reduction into Tumor-Aggressiveness Composites (TAC) alongside matched clinical feature sets.
 2. **Quantum Kernel Survival Models:** Quantum Kernel Ridge Regression (QK-RR) and Quantum Support Vector Machines with $ZZ$-full, $ZZ$-linear, and $Z$ feature maps.
-3. **Exact Interventional Shapley Attribution:** An exact $O(2^d \cdot n)$ closed-form Shapley attribution theorem for non-linear quantum kernels that guarantees the Efficiency Axiom to machine precision ($\le 1.8 \times 10^{-15}$).
-4. **Dynamic Programming $Z$-Recursion:** An exact $O(|B| \cdot d^2 \cdot n)$ recursive algorithm for product-state quantum kernels, reducing explanation latency to under $80\text{ ms}$ per patient for $d=13$.
+3. **Exact Interventional Shapley Attribution:** Closed-form exact Shapley attribution for non-linear quantum kernel models that satisfies the standard efficiency property to machine precision ($\le 1.8 \times 10^{-15}$).
+4. **Dynamic Programming $Z$-Recursion:** An exact $O(|B| \cdot d^2 \cdot n)$ recursive algorithm for product-state quantum kernels, reducing explanation latency to $0.0805\text{ s}$ per patient for $d=13$ ($|B|=50$).
 5. **Multi-Cohort Equivalence Testing:** Comprehensive statistical validation across 4 independent cohorts ($N = 5,765$ patients, $2,966$ events) using Nadeau–Bengio corrected cross-validation variance, Two One-Sided Tests (TOST, equivalence margin $\delta = 0.02$), and DerSimonian–Laird meta-analytic pooling with Hartung–Knapp standard errors.
-6. **Real Quantum Hardware Validation:** Execution on the 156-qubit IBM Quantum Heron r2 processor (`ibm_fez`) with dynamical decoupling, readout twirling, Twirled Readout Error Extrapolation (TREX), and depolarizing noise attenuation modeling.
+6. **Real Quantum Hardware Validation:** Execution on the 156-qubit IBM Quantum Heron r2 processor (`ibm_fez`) with dynamical decoupling, readout error mitigation via non-negative least squares (NNLS), and depolarizing noise attenuation modeling.
 
 ---
 
@@ -55,11 +55,15 @@ $$K(x, y) = |\langle \Phi(x) | \Phi(y) \rangle|^2 = |\langle 0^{\otimes d} | U^\
 For $ZZ$-feature maps with $L$ repetitions:
 $$U(x) = \prod_{l=1}^L \left( \exp\left( -i \sum_{(j,k) \in E} (\pi - \beta x_j)(\pi - \beta x_k) Z_j Z_k \right) \exp\left( -i \sum_{j=1}^d \beta x_j Z_j \right) H^{\otimes d} \right)$$
 
-### 2. Exact Interventional Shapley Attribution
+### 2. Exact Interventional Shapley Attribution & Efficiency
 For a kernel survival model $f(x) = \sum_{i=1}^n \alpha_i K(x, z_i)$, the interventional value function over coalition $S \subseteq \{1, \dots, d\}$ with background dataset $B$ is:
 $$v(S; x) = \frac{1}{|B|} \sum_{b \in B} f(x_S \sqcup b_{-S})$$
 The exact Shapley attribution $\phi_j(x)$ for feature $j$ satisfies:
 $$\phi_j(x) = \sum_{S \subseteq \{1,\dots,d\} \setminus \{j\}} \frac{|S|!(d - |S| - 1)!}{d!} \left[ v(S \cup \{j\}; x) - v(S; x) \right]$$
+
+By the standard efficiency property of Shapley values, the attributions sum exactly to the model output centered at the baseline expected value:
+$$\sum_{j=1}^d \phi_j(x) = f(x) - \mathbb{E}_{b \in B}[f(b)]$$
+which is satisfied to floating-point precision ($\le 1.8 \times 10^{-15}$).
 
 ### 3. $O(|B| \cdot d^2 \cdot n)$ Product-State $Z$-Recursion
 When using non-entangling $Z$-feature maps, $K(x, y) = \prod_{j=1}^d \cos^2(\beta(x_j - y_j))$. The exact attribution factorizes as:
@@ -184,16 +188,16 @@ where $e_k$ are elementary symmetric polynomials computed via dynamic programmin
 
 | Cohort | Sample Size ($N$) | Events ($E$) | Event Rate | Median Follow-Up (months) | Primary Feature Representation |
 |---|---|---|---|---|---|
-| **WPBC** | 194 | 46 | 23.7% | 58.0 | 3D TAC Composite (Tumor Size, Lymph Nodes, Nuclear Shape) / 6D Top-MI |
-| **GBSG2** | 686 | 299 | 43.6% | 54.0 | 3D Composite (T-Stage, N-Nodes, Histological Grade) / 8D Matched |
-| **METABRIC** | 1,903 | 1,103 | 58.0% | 196.6 | 3D Composite (MKI67 Proliferation, Lymph Nodes, Tumor Size) / 9D Matched |
-| **Rotterdam** | 2,982 | 1,518 | 50.9% | 106.6 | 3D Composite (Age/Menopause, N-Nodes, Tumor Size/Grade) / 9D Matched |
+| **WPBC** | 194 | 46 | 23.7% | 58.0 | 3D TAC Composite ($\log(1+\text{tumor size})$, $\log(1+\text{nodes})$, worst morphology $z$) / 6D Top-MI |
+| **GBSG2** | 686 | 299 | 43.6% | 54.0 | 3D Composite (T-stage, $\log(1+\text{nodes})$, histological grade $z$) / 8D Matched |
+| **METABRIC** | 1,903 | 1,103 | 58.0% | 196.6 | 3D Composite (MKI67 proliferation, age, treatment burden composite) / 9D Matched |
+| **Rotterdam** | 2,982 | 1,518 | 50.9% | 106.6 | 3D Composite (tumor size $z$, $\log(1+\text{nodes})$, histological grade $z$) / 9D Matched |
 | **Total** | **5,765** | **2,966** | **51.4%** | — | — |
 
 - **WPBC:** Derived from UCI Machine Learning Repository (ID 16; Street, Mangasarian & Wolberg, 1995). 4 cases with missing nodal counts removed ($N=194$).
 - **GBSG2:** German Breast Cancer Study Group 2 trial dataset loaded directly via `scikit-survival`.
 - **METABRIC:** Molecular Taxonomy of Breast Cancer International Consortium dataset processed via DeepSurv standard format ($N=1,903$).
-- **Rotterdam:** Rotterdam Breast Cancer Study dataset ($N=2,982$), recurrence-free survival endpoint.
+- **Rotterdam:** Rotterdam Breast Cancer Study dataset ($N=2,982$). Endpoint: recurrence (1,518 events); patients who died without recurrence are censored at last follow-up ($N=1,464$ censored).
 
 ---
 
@@ -239,7 +243,7 @@ python3 experiments/e08_kernel_geometry.py
 ---
 
 ### 3. Attribution Scaling & Z-Recursion Timing
-Validate the theoretical $O(2^d \cdot n)$ exact Shapley scaling and benchmark the $O(|B| \cdot d^2 \cdot n)$ dynamic programming $Z$-recursion:
+Validate the exact Shapley scaling and benchmark the $O(|B| \cdot d^2 \cdot n)$ dynamic programming $Z$-recursion:
 ```bash
 python3 experiments/e03_attribution_scaling.py
 python3 revision_experiments/P1D_zrec_timing.py
@@ -323,8 +327,8 @@ python3 make_figures.py
 | Claim / Manuscript Milestone | Numerical Result | Source Code Runner | Result Artifact |
 |---|---|---|---|
 | **TAC Log-Rank Separation** | $p = 9.0 \times 10^{-5}$ | `experiments/run_pipeline.py` | `results/wpbc_baseline/tac_km.json` |
-| **Exact Shapley Efficiency Axiom** | Max deviation $\le 1.8 \times 10^{-15}$ | `experiments/run_stats_shap.py` | `results/wpbc_baseline/shap_summary.json` |
-| **$Z$-Recursion Speedup ($d=13$)** | $76.5\text{ ms}$ per patient ($|B|=50$) | `revision_experiments/P1D_zrec_timing.py` | `results/dev_items/P1D_zrec_timing.json` |
+| **Exact Shapley Efficiency Property** | Max deviation $\le 1.8 \times 10^{-15}$ | `experiments/run_stats_shap.py` | `results/wpbc_baseline/shap_summary.json` |
+| **$Z$-Recursion Speedup ($d=13$)** | $0.0805\text{ s}$ per patient ($|B|=50$) | `revision_experiments/P1D_zrec_timing.py` | `results/dev_items/P1D_zrec_timing.json` |
 | **Multi-Cohort Equivalence (Pooled)** | $\Delta C = +0.0002$ ($95\%\text{ CI } [-0.0030, +0.0034]$) | `revision_experiments/P1A_analysis.py` | `results/dev_items/P1A_summary.json` |
 | **Matched-Feature Equivalence (Pooled)** | $\Delta C = +0.0024$ ($95\%\text{ CI } [-0.0031, +0.0079]$) | `revision_experiments/P1A_analysis.py` | `results/dev_items/P1A_summary.json` |
 | **Lower Bandwidth Boundary Check** | $0\%$ lower edge selection across 8 analyses | `revision_experiments/P1A_run.py` | `results/dev_items/P1A_extended_beta.csv` |
@@ -341,11 +345,11 @@ python3 make_figures.py
 
 All quantum hardware evaluations were performed on **`ibm_fez`**, an IBM Quantum Heron r2 processor featuring 156 superconducting transmon qubits with heavy-hex topology.
 
-### Error Mitigation Pipeline
-1. **Physical Layout Mapping:** Contiguous linear chains (qubits `[64, 65, 66]` for $d=3$) optimized for $T_1$, $T_2$, and two-qubit gate fidelities.
+### Error Mitigation & Calibration Pipeline
+1. **Physical Layout Mapping:** Qubits `[110, 109, 118]` for $d=3$ (contiguous chain on `ibm_fez` with low two-qubit gate error rates).
 2. **Dynamical Decoupling (DD):** $XY4$ pulse sequences inserted during idle qubit periods to suppress low-frequency dephasing.
-3. **Twirled Readout Error Extrapolation (TREX):** Randomized Pauli twirling on measurement lines to convert coherent readout errors into classical diagonal stochastic channels.
-4. **Shot Budget:** 4,096 shots per target kernel evaluation, 1,024 shots per anchor-background pair.
+3. **Readout Error Mitigation:** Measured $2^d \times 2^d$ assignment confusion matrix inverted using Non-Negative Least Squares (NNLS) to ensure physical probability distributions.
+4. **Shot Budget:** 1,024 shots per kernel entry (compute-uncompute circuits), and 4,096 shots for identity/normalization and readout calibration circuits.
 
 ---
 
